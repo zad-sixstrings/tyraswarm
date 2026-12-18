@@ -10,15 +10,12 @@ TyraSwarm was made with the help of AI. Most of the code, the Tyranid text and t
 
 ## Play it
 
-The game lives in [`web/`](web/README.md). It needs only Node 20 or newer:
-
 ```bash
-cd web
 npm install
 npm run dev
 ```
 
-Then open the address it prints. The [web README](web/README.md) has the other commands, including the tests and the pacing simulator.
+It needs Node 20 or newer and runs on Linux, Windows and macOS. Open the address it prints (usually http://localhost:5173); edits show up instantly.
 
 ## What's different from Swarm Simulator
 
@@ -32,48 +29,36 @@ Then open the address it prints. The [web README](web/README.md) has the other c
   - the genetic codex, a permanent strand for each kind of world devoured.
 - **Rebalanced pacing,** checked with a simulator that plays the game, so there are no multi-day stretches with nothing new to unlock.
 
-## What's in this repository
+## Other commands
 
-- `web/`: TyraSwarm, rewritten in Svelte and TypeScript. This is the game.
-- `swarmsim-coffee/` and `tables/`: the original Swarm Simulator app (CoffeeScript and AngularJS), reskinned with the Tyranid names and text. [`tables/reskin_tyranid.py`](tables/reskin_tyranid.py) applies the names. It builds with the original toolchain through Docker; see the original README below.
+- `npm test`: run the engine and mechanics tests
+- `npm run check`: type-check the Svelte and TypeScript code
+- `npm run sim`: the pacing simulator. A bot plays every scenario (original rules, each world kind, each fleet) and reports when things unlock and the longest stretches with nothing new. Takes about 15 minutes; `SIM_ONLY=fleet npm run sim` runs the scenarios whose name contains "fleet"
+- `npm run build`: build a static site into `dist/`, which can be hosted anywhere (GitHub Pages, Netlify, any web server) or opened from a local server
+
+## Where things live
+
+- `src/lib/engine/`: the game engine, ported from Swarm Simulator (units, upgrades, achievements, ascension, number formatting)
+- `src/lib/data/`: the game data (organisms, adaptations, achievements), in JSON
+- `src/lib/mechanics.ts`: TyraSwarm's own mechanics: prey worlds (each kind has a trait), hive fleets (chosen before devouring a world), prey events (claimable opportunities), Reclamation milestones (stages on the way to devouring a world, each adding energy), and the genetic codex (a permanent strand for each kind of world devoured)
+- `sim/`: the pacing simulator
+- `src/lib/components/`: the interface; `Planet.svelte` draws the world being devoured
+- `src/lib/store.svelte.ts`: game state, the clock, saving and loading
+
+Saves are kept in the browser's local storage under `tyraswarm-save-v1`. Use Options › Export to move a save between machines.
+
+## Cheats while developing
+
+In the browser console, in dev mode only:
+
+```js
+__tyra.game().unit('meat')._setCount(1e12)   // set any unit's count
+__tyra.game().state.ext.nextEventAt = 0       // trigger a prey event now
+__tyra.reset()                                // start over
+```
 
 ## License and credits
 
 - **License.** Swarm Simulator is released under the GNU General Public License v3, and so is TyraSwarm (see [LICENSE](LICENSE)).
-- **Credits.** The original game, its design and its engine are Evan Rosson's work. The Swarm Simulator README is kept in full below.
+- **Credits.** The original game, its design and its engine are Evan Rosson's work. This repository started as a fork of [swarmsim/swarm](https://github.com/swarmsim/swarm), and its history is kept.
 - **Games Workshop.** TyraSwarm is an unofficial fan project, not affiliated with or endorsed by Games Workshop. Warhammer 40,000, Tyranids and the names of their creatures are trademarks of Games Workshop Ltd.
-
----
-
-The original Swarm Simulator README follows.
-
-# [Swarm Simulator](https://www.swarmsim.com)
-
-- [production](https://www.swarmsim.com) ([alternate](https://netlify-www.swarmsim.com)): [![Netlify Status](https://api.netlify.com/api/v1/badges/70438cbc-039c-4d05-9f5b-f1a7fc26d0fc/deploy-status)](https://app.netlify.com/sites/swarmsim-www/deploys)
-- [preprod](https://preprod.swarmsim.com) ([alternate](https://netlify-preprod.swarmsim.com)): [![Netlify Status](https://api.netlify.com/api/v1/badges/98a6d6c6-0c3d-4113-b2fc-5ff063dfe631/deploy-status)](https://app.netlify.com/sites/swarmsim-preprod/deploys)
-- [![continuous integration](https://github.com/swarmsim/swarm/actions/workflows/ci.yml/badge.svg)](https://github.com/swarmsim/swarm/actions/workflows/ci.yml)
-- [Edit the source code](CONTRIBUTING.md)
-
-<!-- [![Dependency Status](https://david-dm.org/swarmsim/swarm.svg)](https://david-dm.org/swarmsim/swarm) -->
-<!-- [![devDependency Status](https://david-dm.org/swarmsim/swarm/dev-status.svg)](https://david-dm.org/swarmsim/swarm#info=devDependencies) -->
-<!-- [![Bower dependency Status](https://gemnasium.com/swarmsim/swarm.svg)](https://gemnasium.com/swarmsim/swarm) -->
-
-Starting with only a few larvae and a small pile of meat, build a merciless swarm of trillions of giant alien bugs.
-
-Built with love by Evan Rosson using
-[Coffeescript](http://coffeescript.org),
-[AngularJS](https://angularjs.org),
-[Yeoman](http://yeoman.io)'s [generator-angular](https://github.com/yeoman/generator-angular),
-Evan's own [swarm-numberformat](https://github.com/erosson/swarm-numberformat),
-and [other libraries](https://github.com/swarmsim/swarm/blob/master/bower.json)
-packaged by [Bower](http://bower.io/).
-Inspired by [the best Starcraft race](https://en.wikipedia.org/wiki/Races_of_StarCraft#The_Zerg "I haven't violated copyright I think, please don't sue me Blizz").
-
-- [Spreadsheet with game data](https://docs.google.com/spreadsheets/d/1ughCy983eK-SPIcDYPsjOitVZzY10WdI2MGGrmxzxF4/pubhtml),
-  imported by [Tabletop](https://github.com/jsoma/tabletop).
-  [Edit it, if you think you can](https://docs.google.com/spreadsheets/d/1ughCy983eK-SPIcDYPsjOitVZzY10WdI2MGGrmxzxF4/edit "spoiler: you can't").
-- [Google Analytics](https://www.google.com/analytics/web/?hl=en#report/visitors-overview/a53523462w86246489p89488811/) >
-  [realtime stats](https://www.google.com/analytics/web/?hl=en#realtime/rt-overview/a53523462w86246489p89488811/).
-  - [Public stats](http://www.seethestats.com/site/swarmsim.github.io/STSlT5DxvZf)
-- [Webmaster Tools](https://www.google.com/webmasters/tools/dashboard?hl=en&siteUrl=http://swarmsim.github.io/&authuser=0). [Links](https://www.google.com/webmasters/tools/external-links?hl=en&siteUrl=http://swarmsim.github.io/&authuser=0).
-- Kongregate save sync server: [source](https://github.com/swarmsim/swarm-server), [prod environment](https://console.aws.amazon.com/elasticbeanstalk/home?region=us-east-1#/application/overview?applicationName=swarm-server)
