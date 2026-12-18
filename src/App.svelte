@@ -164,17 +164,24 @@
     max-width: 1600px;
     margin: 0 auto;
   }
+  /* a column the height of the window: everything keeps its natural size and
+     the Hive Mind log takes what is left, scrolling on its own. If even that
+     is too tight, the whole column scrolls. */
   .hive {
-    display: grid;
-    align-content: start;
-    grid-template-columns: minmax(0, 1fr);
-    grid-auto-rows: max-content;
+    display: flex;
+    flex-direction: column;
     gap: 1.25rem;
     position: sticky;
     top: 5rem;
-    max-height: calc(100vh - 6rem);
+    height: calc(100vh - 6rem);
     overflow-y: auto;
-    scrollbar-width: none;
+  }
+  .hive > :global(*) {
+    flex: none;
+  }
+  .hive > :global(.log) {
+    flex: 1 1 0;
+    min-height: 7.5rem;
   }
   .world {
     display: grid;
@@ -186,8 +193,14 @@
     position: relative;
     isolation: isolate;
   }
+  /* on short windows the globe gives up height so the Hive Mind log keeps room:
+     about 580px of the window goes to the header, caption, tabs and log */
+  .render.globe :global(.planet) {
+    width: min(100%, max(11rem, 100vh - 580px));
+    justify-self: center;
+  }
   /* the globe hangs in the Shadow in the Warp: a synapse halo behind it */
-  .render.globe::before {
+  .render.globe :global(.planet)::before {
     content: '';
     position: absolute;
     inset: 2% 2% auto;
@@ -362,7 +375,7 @@
     }
     .hive {
       position: static;
-      max-height: none;
+      height: auto;
       overflow: visible;
     }
     .world {
