@@ -1,6 +1,8 @@
 # TyraSwarm (web)
 
-A Tyranid swarm idle game, rewritten in Svelte from Swarm Simulator. No Docker, Ruby or old Node needed: it runs anywhere Node 20+ runs (Linux, Windows, macOS).
+A Tyranid swarm idle game, rewritten in Svelte from [Swarm Simulator](https://www.swarmsim.com) by Evan Rosson, under the GPLv3. No Docker, Ruby or old Node needed: it runs anywhere Node 20+ runs (Linux, Windows, macOS).
+
+It was made with AI assistance: see the [main README](../README.md) for credits and details.
 
 ## Play it while developing
 
@@ -23,7 +25,7 @@ Then open the address it prints (usually http://localhost:5173). Edits show up i
 
 - `src/lib/engine/`: the game engine, ported from Swarm Simulator (units, upgrades, achievements, ascension, number formatting)
 - `src/lib/data/`: the game data (organisms, adaptations, achievements), in JSON
-- `src/lib/mechanics.ts`: TyraSwarm's own mechanics: prey worlds (each kind has a trait), hive fleets (chosen before devouring a world), prey events (claimable opportunities) and Reclamation milestones (stages on the way to devouring a world, each adding energy) and the genetic codex (a permanent strand for each kind of world devoured)
+- `src/lib/mechanics.ts`: TyraSwarm's own mechanics: prey worlds (each kind has a trait), hive fleets (chosen before devouring a world), prey events (claimable opportunities), Reclamation milestones (stages on the way to devouring a world, each adding energy), and the genetic codex (a permanent strand for each kind of world devoured)
 - `sim/`: the pacing simulator
 - `src/lib/components/`: the interface; `Planet.svelte` draws the world being devoured
 - `src/lib/store.svelte.ts`: game state, the clock, saving and loading

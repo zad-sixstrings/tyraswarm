@@ -1,14 +1,47 @@
 # TyraSwarm
 
-A Tyranid-themed reskin of [Swarm Simulator](https://www.swarmsim.com). Starting with only a few larvae and a small pile of biomass, grow a hive fleet of trillions and devour world after world.
+An idle game about a Tyranid hive fleet. Start with a few larvae and a small pile of biomass, grow a swarm of trillions, and devour world after world.
 
-The game mechanics, balance and code are Swarm Simulator's, by Evan Rosson, used under the GPLv3 (see [LICENSE](LICENSE)). Only the names and flavour text have changed. Unit and upgrade IDs are unchanged, so saves stay compatible.
+TyraSwarm is a fork of [Swarm Simulator](https://www.swarmsim.com) by Evan Rosson ([source](https://github.com/swarmsim/swarm)). Its engine, its core mechanics and most of its numbers come from Swarm Simulator, and that game's way of making numbers grow, and of always having something new about to unlock, is what TyraSwarm sets out to keep. If you enjoy TyraSwarm, go and play the original.
 
-TyraSwarm is an unofficial fan project. It is not affiliated with or endorsed by Games Workshop. Warhammer 40,000, Tyranids and the names of their creatures are trademarks of Games Workshop Ltd.
+## Made with AI assistance
 
-The Tyranid names live in the `tables/src/*/data.ts` files, and are applied by [`tables/reskin_tyranid.py`](tables/reskin_tyranid.py). Per-unit descriptions with live numbers are in `swarmsim-coffee/app/views/desc/`.
+TyraSwarm was made with the help of AI. Most of the code, the Tyranid text and the balance work were written with Claude, Anthropic's AI model, working under the direction of the project's maintainer, who decided what to build and reviewed and play-tested the results. Commits written with Claude are marked with a `Co-Authored-By: Claude` line.
 
-A rewrite in Svelte lives in [`web/`](web/README.md): a new interface, a world you watch being devoured, and new mechanics on top of the same engine (prey worlds, hive fleets, prey events, Reclamation milestones and the genetic codex). It runs with just Node: `cd web && npm install && npm run dev`.
+## Play it
+
+The game lives in [`web/`](web/README.md). It needs only Node 20 or newer:
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+Then open the address it prints. The [web README](web/README.md) has the other commands, including the tests and the pacing simulator.
+
+## What's different from Swarm Simulator
+
+- **Tyranid lore throughout.** Every unit, upgrade and achievement has been renamed and rewritten as part of a Tyranid hive fleet.
+- **A new interface** with a drawn world that is visibly consumed as you play, either as a flat map or a 3D globe.
+- **New mechanics on the same engine:**
+  - prey worlds, where each kind of world has its own trait;
+  - hive fleets, chosen before you devour a world;
+  - prey events, short-lived opportunities to claim;
+  - Reclamation milestones, stages on the way to devouring a world;
+  - the genetic codex, a permanent strand for each kind of world devoured.
+- **Rebalanced pacing,** checked with a simulator that plays the game, so there are no multi-day stretches with nothing new to unlock.
+
+## What's in this repository
+
+- `web/`: TyraSwarm, rewritten in Svelte and TypeScript. This is the game.
+- `swarmsim-coffee/` and `tables/`: the original Swarm Simulator app (CoffeeScript and AngularJS), reskinned with the Tyranid names and text. [`tables/reskin_tyranid.py`](tables/reskin_tyranid.py) applies the names. It builds with the original toolchain through Docker; see the original README below.
+
+## License and credits
+
+- **License.** Swarm Simulator is released under the GNU General Public License v3, and so is TyraSwarm (see [LICENSE](LICENSE)).
+- **Credits.** The original game, its design and its engine are Evan Rosson's work. The Swarm Simulator README is kept in full below.
+- **Games Workshop.** TyraSwarm is an unofficial fan project, not affiliated with or endorsed by Games Workshop. Warhammer 40,000, Tyranids and the names of their creatures are trademarks of Games Workshop Ltd.
 
 ---
 
