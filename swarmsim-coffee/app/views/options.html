@@ -15,7 +15,7 @@
     <label style="font-weight:normal"><input type="radio" ng-model="form.scrolling" value="none" ng-change="options.scrolling(form.scrolling)" ng-init="form.scrolling=options.scrolling()">Browser default</input></label>
     <label style="font-weight:normal"><input type="radio" ng-model="form.scrolling" value="resize" ng-change="options.scrolling(form.scrolling)">Resize automatically, no inner scrollbar</input></label>
     <label style="font-weight:normal"><input type="radio" ng-model="form.scrolling" value="lockhover" ng-change="options.scrolling(form.scrolling)"><span class="envalert">(beta)</span> Lock mousewheel scrolling</input></label>
-    <p ng-if="form.scrolling=='lockhover'">This makes mousewheel scrolling only affect Swarm Simulator's scrollbar, instead of the whole Kongregate page, while your mouse is over the game. We're still testing this option - if it's broken for you, <a href="#/contact">please report it</a>!</p>
+    <p ng-if="form.scrolling=='lockhover'">This makes mousewheel scrolling only affect TyraSwarm's scrollbar, instead of the whole Kongregate page, while your mouse is over the game. We're still testing this option - if it's broken for you, <a href="#/contact">please report it</a>!</p>
     <p ng-if="options.isScrollingChangedFromResizeSincePageLoad && form.scrolling!='resize'">The game will widen to fill your screen when you refresh the page.</p>
     <p>Minimum size:
       <input ng-model="form.iframeMinSize.x" type="number" min="0" max="99999" ng-change="options.iframeMinX(form.iframeMinSize.y)">&times;
@@ -23,7 +23,7 @@
       <button class="btn btn-default" ng-class="{disabled:isDefaultMinSize()}" ng-click="resetMinSize()">Reset size</button>
     </p>
     <p ng-if="form.scrolling!='resize' && !isDefaultMinSize()">
-      Swarm Simulator can't automatically stretch to fill the width of your screen when a minimum size is set.
+      TyraSwarm can't automatically stretch to fill the width of your screen when a minimum size is set.
     </p>
   </div>
 
@@ -53,7 +53,7 @@
     <label ng-repeat="vu in options.VELOCITY_UNITS.list" style="font-weight:normal" class="titlecase">
       <input type="radio" ng-model="form.velocityUnit" value="{{vu.name}}" ng-change="options.velocityUnit(form.velocityUnit)">{{vu.plural}}</input>
     </label>
-    <p>Example: {{10 * options.velocityUnit().mult|longnum}} meat/{{options.velocityUnit().name}}</p>
+    <p>Example: {{10 * options.velocityUnit().mult|longnum}} biomass/{{options.velocityUnit().name}}</p>
   </div>
 
   <div class="form-group">
@@ -121,11 +121,11 @@
   </div>
   <div>
     <p><a class="" data-toggle="collapse" data-target="#saveDetails" href="javascript:" aria-expanded="false" aria-controls="saveDetails">
-      Where is Swarm Simulator's data saved?
+      Where is TyraSwarm's data saved?
     </a></p>
     <div class="collapse" id="saveDetails">
       <div class="well">
-        <p>Swarm Simulator saves your progress in your browser's localstorage, cookies, and Flash (SWF) storage. Your saved game will be loaded if it's found in any one of these sources. This is done to avoid accidentally losing your saved data; it's not intended to track you or otherwise invade your privacy. The 'wipe all saved data' button below will clear all three storage locations.</p>
+        <p>TyraSwarm saves your progress in your browser's localstorage, cookies, and Flash (SWF) storage. Your saved game will be loaded if it's found in any one of these sources. This is done to avoid accidentally losing your saved data; it's not intended to track you or otherwise invade your privacy. The 'wipe all saved data' button below will clear all three storage locations.</p>
         <p ng-repeat="detail in savedDataDetails">
           <span class="titlecase">{{detail.name}}</span> storage:
           <span ng-if="detail.exists">{{detail.size}} chars</span>

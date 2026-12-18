@@ -1,7 +1,7 @@
 {
-  "name": "Swarm Simulator",
-  "short_name": "Swarm Simulator",
-  "description":"An incremental game. Starting with just a few larvae and a small pile of meat, grow a massive swarm of giant bugs.",
+  "name": "TyraSwarm",
+  "short_name": "TyraSwarm",
+  "description":"An incremental game. Starting with just a few larvae and a small pile of biomass, grow a Tyranid hive fleet that devours the galaxy.",
   "display":"standalone",
   "icons": [{
     "src":"favicon.ico",

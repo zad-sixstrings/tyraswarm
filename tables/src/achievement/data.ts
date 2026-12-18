@@ -26,7 +26,7 @@ const list: C.Achievement[] = [
     "name": "expansion1",
     "l": {
       "description": "Create your first expansion",
-      "label": "two base play",
+      "label": "first landing",
       "longdesc": ""
     },
     "points": 10,
@@ -89,7 +89,7 @@ const list: C.Achievement[] = [
     "name": "expansion4",
     "l": {
       "description": "Have $REQUIRED expansions at once",
-      "label": "creepy",
+      "label": "creeping",
       "longdesc": ""
     },
     "points": 40,
@@ -214,7 +214,7 @@ const list: C.Achievement[] = [
   {
     "name": "drone1",
     "l": {
-      "description": "Hatch your first drone",
+      "description": "Spawn your first ripper",
       "label": "a good start",
       "longdesc": ""
     },
@@ -235,9 +235,9 @@ const list: C.Achievement[] = [
   {
     "name": "drone2",
     "l": {
-      "description": "Hatch $REQUIRED drones",
-      "label": "supply limit exceeded",
-      "longdesc": "Drones hatched by queens don't count."
+      "description": "Spawn $REQUIRED rippers",
+      "label": "ripper swarm",
+      "longdesc": "Rippers spawned by tervigons don't count."
     },
     "points": 20,
     "requires": [
@@ -256,9 +256,9 @@ const list: C.Achievement[] = [
   {
     "name": "drone3",
     "l": {
-      "description": "Hatch $REQUIRED drones",
+      "description": "Spawn $REQUIRED rippers",
       "label": "\"exponential\" growth",
-      "longdesc": "Drones hatched by queens don't count."
+      "longdesc": "Rippers spawned by tervigons don't count."
     },
     "points": 30,
     "requires": [
@@ -277,8 +277,8 @@ const list: C.Achievement[] = [
   {
     "name": "queen1",
     "l": {
-      "description": "Hatch your first queen",
-      "label": "queen me",
+      "description": "Spawn your first tervigon",
+      "label": "mother of thousands",
       "longdesc": ""
     },
     "points": 10,
@@ -298,9 +298,9 @@ const list: C.Achievement[] = [
   {
     "name": "queen2",
     "l": {
-      "description": "Hatch $REQUIRED queens",
+      "description": "Spawn $REQUIRED tervigons",
       "label": "is this the real life?",
-      "longdesc": "Queens hatched by nests don't count."
+      "longdesc": "Tervigons spawned by brood chambers don't count."
     },
     "points": 20,
     "requires": [
@@ -319,9 +319,9 @@ const list: C.Achievement[] = [
   {
     "name": "queen3",
     "l": {
-      "description": "Hatch $REQUIRED queens",
+      "description": "Spawn $REQUIRED tervigons",
       "label": "don't stop me now",
-      "longdesc": "Queens hatched by nests don't count."
+      "longdesc": "Tervigons spawned by brood chambers don't count."
     },
     "points": 30,
     "requires": [
@@ -340,8 +340,8 @@ const list: C.Achievement[] = [
   {
     "name": "nest1",
     "l": {
-      "description": "Build your first nest",
-      "label": "I wanna be the very nest",
+      "description": "Grow your first brood chamber",
+      "label": "brood awakening",
       "longdesc": ""
     },
     "points": 10,
@@ -361,8 +361,8 @@ const list: C.Achievement[] = [
   {
     "name": "nest2",
     "l": {
-      "description": "Build $REQUIRED nests",
-      "label": "to hatch them is my real test",
+      "description": "Grow $REQUIRED brood chambers",
+      "label": "brood war",
       "longdesc": ""
     },
     "points": 20,
@@ -382,7 +382,7 @@ const list: C.Achievement[] = [
   {
     "name": "nest3",
     "l": {
-      "description": "Build $REQUIRED nests",
+      "description": "Grow $REQUIRED brood chambers",
       "label": "final nesting place",
       "longdesc": ""
     },
@@ -403,7 +403,7 @@ const list: C.Achievement[] = [
   {
     "name": "greaterqueen1",
     "l": {
-      "description": "Hatch your first greater queen",
+      "description": "Spawn your first norn queen",
       "label": "some are born great",
       "longdesc": ""
     },
@@ -424,8 +424,8 @@ const list: C.Achievement[] = [
   {
     "name": "greaterqueen2",
     "l": {
-      "description": "Hatch $REQUIRED greater queens",
-      "label": "catherine",
+      "description": "Spawn $REQUIRED norn queens",
+      "label": "norn again",
       "longdesc": ""
     },
     "points": 20,
@@ -445,7 +445,7 @@ const list: C.Achievement[] = [
   {
     "name": "greaterqueen3",
     "l": {
-      "description": "Hatch $REQUIRED greater queens",
+      "description": "Spawn $REQUIRED norn queens",
       "label": "greater and greater",
       "longdesc": ""
     },
@@ -466,8 +466,8 @@ const list: C.Achievement[] = [
   {
     "name": "hive1",
     "l": {
-      "description": "Build your first hive",
-      "label": "we'll do it hive",
+      "description": "Raise your first capillary tower",
+      "label": "tap the planet",
       "longdesc": ""
     },
     "points": 10,
@@ -487,8 +487,8 @@ const list: C.Achievement[] = [
   {
     "name": "hive2",
     "l": {
-      "description": "Build $REQUIRED hives",
-      "label": "breaking out",
+      "description": "Raise $REQUIRED capillary towers",
+      "label": "drink it dry",
       "longdesc": ""
     },
     "points": 20,
@@ -508,8 +508,8 @@ const list: C.Achievement[] = [
   {
     "name": "hive3",
     "l": {
-      "description": "Build $REQUIRED hives",
-      "label": "hive mind",
+      "description": "Raise $REQUIRED capillary towers",
+      "label": "strip-mining",
       "longdesc": ""
     },
     "points": 30,
@@ -529,8 +529,8 @@ const list: C.Achievement[] = [
   {
     "name": "hivequeen1",
     "l": {
-      "description": "Hatch your first hive queen",
-      "label": "too many kinds of queens",
+      "description": "Spawn your first dominatrix",
+      "label": "dominance",
       "longdesc": ""
     },
     "points": 10,
@@ -550,8 +550,8 @@ const list: C.Achievement[] = [
   {
     "name": "hivequeen2",
     "l": {
-      "description": "Hatch $REQUIRED hive queens",
-      "label": "or just too many queens",
+      "description": "Spawn $REQUIRED dominatrices",
+      "label": "dominion",
       "longdesc": ""
     },
     "points": 20,
@@ -571,8 +571,8 @@ const list: C.Achievement[] = [
   {
     "name": "hivequeen3",
     "l": {
-      "description": "Hatch $REQUIRED hive queens",
-      "label": "no more queens, honest",
+      "description": "Spawn $REQUIRED dominatrices",
+      "label": "domination",
       "longdesc": ""
     },
     "points": 30,
@@ -592,8 +592,8 @@ const list: C.Achievement[] = [
   {
     "name": "empress1",
     "l": {
-      "description": "Grow your first hive empress",
-      "label": "queen of queens",
+      "description": "Grow your first hive ship",
+      "label": "set sail",
       "longdesc": ""
     },
     "points": 10,
@@ -613,8 +613,8 @@ const list: C.Achievement[] = [
   {
     "name": "empress2",
     "l": {
-      "description": "Grow $REQUIRED hive empresses",
-      "label": "wu zetian",
+      "description": "Grow $REQUIRED hive ships",
+      "label": "armada",
       "longdesc": ""
     },
     "points": 20,
@@ -634,8 +634,8 @@ const list: C.Achievement[] = [
   {
     "name": "empress3",
     "l": {
-      "description": "Grow $REQUIRED hive empresses",
-      "label": "matriarchy",
+      "description": "Grow $REQUIRED hive ships",
+      "label": "hive fleet",
       "longdesc": ""
     },
     "points": 30,
@@ -655,7 +655,7 @@ const list: C.Achievement[] = [
   {
     "name": "prophet1",
     "l": {
-      "description": "Grow your first neuroprophet",
+      "description": "Grow your first neurothrope",
       "label": "1. collect larvae",
       "longdesc": ""
     },
@@ -676,7 +676,7 @@ const list: C.Achievement[] = [
   {
     "name": "prophet2",
     "l": {
-      "description": "Grow $REQUIRED neuroprophets",
+      "description": "Grow $REQUIRED neurothropes",
       "label": "2. ?",
       "longdesc": ""
     },
@@ -697,8 +697,8 @@ const list: C.Achievement[] = [
   {
     "name": "prophet3",
     "l": {
-      "description": "Grow $REQUIRED neuroprophets",
-      "label": "3. prophet",
+      "description": "Grow $REQUIRED neurothropes",
+      "label": "3. psychic",
       "longdesc": ""
     },
     "points": 30,
@@ -718,8 +718,8 @@ const list: C.Achievement[] = [
   {
     "name": "goddess1",
     "l": {
-      "description": "Grow your first hive neuron",
-      "label": "neurogenesis",
+      "description": "Grow your first zoanthrope",
+      "label": "brain in a jar",
       "longdesc": ""
     },
     "points": 10,
@@ -739,8 +739,8 @@ const list: C.Achievement[] = [
   {
     "name": "goddess2",
     "l": {
-      "description": "Grow $REQUIRED hive neurons",
-      "label": "new neurons",
+      "description": "Grow $REQUIRED zoanthropes",
+      "label": "hover brains",
       "longdesc": ""
     },
     "points": 20,
@@ -760,8 +760,8 @@ const list: C.Achievement[] = [
   {
     "name": "goddess3",
     "l": {
-      "description": "Grow $REQUIRED hive neurons",
-      "label": "neuronerd",
+      "description": "Grow $REQUIRED zoanthropes",
+      "label": "warp lance",
       "longdesc": ""
     },
     "points": 30,
@@ -781,8 +781,8 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon1",
     "l": {
-      "description": "Grow your first neural cluster",
-      "label": "nucleus",
+      "description": "Grow your first maleceptor",
+      "label": "bad vibes",
       "longdesc": ""
     },
     "points": 10,
@@ -802,7 +802,7 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon2",
     "l": {
-      "description": "Grow $REQUIRED neural clusters",
+      "description": "Grow $REQUIRED maleceptors",
       "label": "ganglion",
       "longdesc": ""
     },
@@ -823,8 +823,8 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon3",
     "l": {
-      "description": "Grow $REQUIRED neural clusters",
-      "label": "cluster-something",
+      "description": "Grow $REQUIRED maleceptors",
+      "label": "mind over matter",
       "longdesc": ""
     },
     "points": 30,
@@ -844,8 +844,8 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon21",
     "l": {
-      "description": "Grow your first hive network",
-      "label": "arpanet",
+      "description": "Grow your first psychic choir",
+      "label": "first harmony",
       "longdesc": ""
     },
     "points": 10,
@@ -865,7 +865,7 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon22",
     "l": {
-      "description": "Grow $REQUIRED hive networks",
+      "description": "Grow $REQUIRED psychic choirs",
       "label": "backpropagation",
       "longdesc": ""
     },
@@ -886,8 +886,8 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon23",
     "l": {
-      "description": "Grow $REQUIRED hive networks",
-      "label": "nydus",
+      "description": "Grow $REQUIRED psychic choirs",
+      "label": "in unison",
       "longdesc": ""
     },
     "points": 30,
@@ -907,8 +907,8 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon31",
     "l": {
-      "description": "Grow your first lesser hive mind",
-      "label": "do you mind?",
+      "description": "Grow your first shadow in the warp",
+      "label": "lights out",
       "longdesc": ""
     },
     "points": 10,
@@ -928,8 +928,8 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon32",
     "l": {
-      "description": "Grow $REQUIRED lesser hive minds",
-      "label": "lesser is morer",
+      "description": "Grow $REQUIRED shadows in the warp",
+      "label": "astropathic silence",
       "longdesc": ""
     },
     "points": 20,
@@ -949,7 +949,7 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon33",
     "l": {
-      "description": "Grow $REQUIRED lesser hive minds",
+      "description": "Grow $REQUIRED shadows in the warp",
       "label": "lord have mercy",
       "longdesc": ""
     },
@@ -970,7 +970,7 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon41",
     "l": {
-      "description": "Grow your first hive mind",
+      "description": "Grow your first hive consciousness",
       "label": "one of us",
       "longdesc": ""
     },
@@ -991,7 +991,7 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon42",
     "l": {
-      "description": "Grow $REQUIRED hive minds",
+      "description": "Grow $REQUIRED hive consciousnesses",
       "label": "groupthink",
       "longdesc": ""
     },
@@ -1012,7 +1012,7 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon43",
     "l": {
-      "description": "Grow $REQUIRED hive minds",
+      "description": "Grow $REQUIRED hive consciousnesses",
       "label": "swarm intelligence",
       "longdesc": ""
     },
@@ -1033,8 +1033,8 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon51",
     "l": {
-      "description": "Grow your first arch-mind",
-      "label": "ante meridiem",
+      "description": "Grow your first gestalt",
+      "label": "gestalt shift",
       "longdesc": ""
     },
     "points": 10,
@@ -1054,8 +1054,8 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon52",
     "l": {
-      "description": "Grow $REQUIRED arch-minds",
-      "label": "archery",
+      "description": "Grow $REQUIRED gestalts",
+      "label": "more than the sum",
       "longdesc": ""
     },
     "points": 20,
@@ -1075,7 +1075,7 @@ const list: C.Achievement[] = [
   {
     "name": "pantheon53",
     "l": {
-      "description": "Grow $REQUIRED arch-minds",
+      "description": "Grow $REQUIRED gestalts",
       "label": "cerebration time",
       "longdesc": ""
     },
@@ -1096,8 +1096,8 @@ const list: C.Achievement[] = [
   {
     "name": "overmind1",
     "l": {
-      "description": "Grow your first overmind",
-      "label": "awaken, my child",
+      "description": "Grow your first hive mind",
+      "label": "the hive mind wakes",
       "longdesc": ""
     },
     "points": 10,
@@ -1117,8 +1117,8 @@ const list: C.Achievement[] = [
   {
     "name": "overmind2",
     "l": {
-      "description": "Grow $REQUIRED overminds",
-      "label": "how ya like my groove?",
+      "description": "Grow $REQUIRED hive minds",
+      "label": "great devourer",
       "longdesc": ""
     },
     "points": 20,
@@ -1138,8 +1138,8 @@ const list: C.Achievement[] = [
   {
     "name": "overmind3",
     "l": {
-      "description": "Grow $REQUIRED overminds",
-      "label": "well done!",
+      "description": "Grow $REQUIRED hive minds",
+      "label": "the hunger",
       "longdesc": ""
     },
     "points": 30,
@@ -1559,7 +1559,7 @@ const list: C.Achievement[] = [
     "name": "ascension3",
     "l": {
       "description": "Ascend $REQUIRED times",
-      "label": "prestigious",
+      "label": "galactic appetite",
       "longdesc": ""
     },
     "points": 50,
@@ -1663,7 +1663,7 @@ const list: C.Achievement[] = [
   {
     "name": "swarmling1",
     "l": {
-      "description": "Hatch $REQUIRED swarmlings",
+      "description": "Spawn $REQUIRED hormagaunts",
       "label": "rush",
       "longdesc": ""
     },
@@ -1684,7 +1684,7 @@ const list: C.Achievement[] = [
   {
     "name": "swarmling2",
     "l": {
-      "description": "Hatch $REQUIRED swarmlings",
+      "description": "Spawn $REQUIRED hormagaunts",
       "label": "metabolic boost",
       "longdesc": ""
     },
@@ -1705,9 +1705,9 @@ const list: C.Achievement[] = [
   {
     "name": "swarmling3",
     "l": {
-      "description": "Hatch $REQUIRED swarmlings",
+      "description": "Spawn $REQUIRED hormagaunts",
       "label": "adrenal glands",
-      "longdesc": "Swarmlings hatched by nexus abilities don't count."
+      "longdesc": "Hormagaunts spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -1726,8 +1726,8 @@ const list: C.Achievement[] = [
   {
     "name": "stinger1",
     "l": {
-      "description": "Hatch $REQUIRED stingers",
-      "label": "beekeeper",
+      "description": "Spawn $REQUIRED gargoyles",
+      "label": "gargoyle watch",
       "longdesc": ""
     },
     "points": 10,
@@ -1747,8 +1747,8 @@ const list: C.Achievement[] = [
   {
     "name": "stinger2",
     "l": {
-      "description": "Hatch $REQUIRED stingers",
-      "label": "to bee or not to bee",
+      "description": "Spawn $REQUIRED gargoyles",
+      "label": "blot out the sun",
       "longdesc": ""
     },
     "points": 10,
@@ -1768,9 +1768,9 @@ const list: C.Achievement[] = [
   {
     "name": "stinger3",
     "l": {
-      "description": "Hatch $REQUIRED stingers",
-      "label": "waxing poetic",
-      "longdesc": "Stingers hatched by nexus abilities don't count."
+      "description": "Spawn $REQUIRED gargoyles",
+      "label": "flying circus",
+      "longdesc": "Gargoyles spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -1789,8 +1789,8 @@ const list: C.Achievement[] = [
   {
     "name": "spider1",
     "l": {
-      "description": "Hatch $REQUIRED arachnomorphs",
-      "label": "with great power",
+      "description": "Spawn $REQUIRED lictors",
+      "label": "hide and seek",
       "longdesc": ""
     },
     "points": 10,
@@ -1810,8 +1810,8 @@ const list: C.Achievement[] = [
   {
     "name": "spider2",
     "l": {
-      "description": "Hatch $REQUIRED arachnomorphs",
-      "label": "the amazing spider",
+      "description": "Spawn $REQUIRED lictors",
+      "label": "now you see me",
       "longdesc": ""
     },
     "points": 10,
@@ -1831,9 +1831,9 @@ const list: C.Achievement[] = [
   {
     "name": "spider3",
     "l": {
-      "description": "Hatch $REQUIRED arachnomorphs",
-      "label": "how do i shot web",
-      "longdesc": "Arachnomorphs hatched by nexus abilities don't count."
+      "description": "Spawn $REQUIRED lictors",
+      "label": "pheromone trail",
+      "longdesc": "Lictors spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -1852,8 +1852,8 @@ const list: C.Achievement[] = [
   {
     "name": "mosquito1",
     "l": {
-      "description": "Hatch $REQUIRED culicimorphs",
-      "label": "sparkly",
+      "description": "Spawn $REQUIRED venomthropes",
+      "label": "bad air",
       "longdesc": ""
     },
     "points": 10,
@@ -1873,8 +1873,8 @@ const list: C.Achievement[] = [
   {
     "name": "mosquito2",
     "l": {
-      "description": "Hatch $REQUIRED culicimorphs",
-      "label": "west nile",
+      "description": "Spawn $REQUIRED venomthropes",
+      "label": "spore cloud",
       "longdesc": ""
     },
     "points": 10,
@@ -1894,9 +1894,9 @@ const list: C.Achievement[] = [
   {
     "name": "mosquito3",
     "l": {
-      "description": "Hatch $REQUIRED culicimorphs",
-      "label": "this achievement sucks",
-      "longdesc": "Culicimorphs hatched by nexus abilities don't count."
+      "description": "Spawn $REQUIRED venomthropes",
+      "label": "this achievement stinks",
+      "longdesc": "Venomthropes spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -1915,8 +1915,8 @@ const list: C.Achievement[] = [
   {
     "name": "locust1",
     "l": {
-      "description": "Hatch $REQUIRED locusts",
-      "label": "shadow over egypt",
+      "description": "Spawn $REQUIRED genestealers",
+      "label": "in the shadows",
       "longdesc": ""
     },
     "points": 10,
@@ -1936,8 +1936,8 @@ const list: C.Achievement[] = [
   {
     "name": "locust2",
     "l": {
-      "description": "Hatch $REQUIRED locusts",
-      "label": "stalemate",
+      "description": "Spawn $REQUIRED genestealers",
+      "label": "purestrain",
       "longdesc": ""
     },
     "points": 10,
@@ -1957,9 +1957,9 @@ const list: C.Achievement[] = [
   {
     "name": "locust3",
     "l": {
-      "description": "Hatch $REQUIRED locusts",
-      "label": "trypophobia",
-      "longdesc": "Locusts hatched by nexus abilities don't count."
+      "description": "Spawn $REQUIRED genestealers",
+      "label": "game over, man",
+      "longdesc": "Genestealers spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -1978,8 +1978,8 @@ const list: C.Achievement[] = [
   {
     "name": "roach1",
     "l": {
-      "description": "Hatch $REQUIRED roaches",
-      "label": "roach coach",
+      "description": "Spawn $REQUIRED carnifexes",
+      "label": "fex appeal",
       "longdesc": ""
     },
     "points": 10,
@@ -1999,8 +1999,8 @@ const list: C.Achievement[] = [
   {
     "name": "roach2",
     "l": {
-      "description": "Hatch $REQUIRED roaches",
-      "label": "roach clips",
+      "description": "Spawn $REQUIRED carnifexes",
+      "label": "screamer-killer",
       "longdesc": ""
     },
     "points": 10,
@@ -2020,9 +2020,9 @@ const list: C.Achievement[] = [
   {
     "name": "roach3",
     "l": {
-      "description": "Hatch $REQUIRED roaches",
-      "label": "papa",
-      "longdesc": "Roaches hatched by nexus abilities don't count."
+      "description": "Spawn $REQUIRED carnifexes",
+      "label": "unstoppable",
+      "longdesc": "Carnifexes spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -2041,8 +2041,8 @@ const list: C.Achievement[] = [
   {
     "name": "giantspider1",
     "l": {
-      "description": "Hatch $REQUIRED giant arachnomorphs",
-      "label": "with greater power",
+      "description": "Spawn $REQUIRED haruspexes",
+      "label": "big appetite",
       "longdesc": ""
     },
     "points": 10,
@@ -2062,8 +2062,8 @@ const list: C.Achievement[] = [
   {
     "name": "giantspider2",
     "l": {
-      "description": "Hatch $REQUIRED giant arachnomorphs",
-      "label": "whatever a spider can",
+      "description": "Spawn $REQUIRED haruspexes",
+      "label": "bottomless",
       "longdesc": ""
     },
     "points": 10,
@@ -2083,9 +2083,9 @@ const list: C.Achievement[] = [
   {
     "name": "giantspider3",
     "l": {
-      "description": "Hatch $REQUIRED giant arachnomorphs",
+      "description": "Spawn $REQUIRED haruspexes",
       "label": "and I'm just sitting here",
-      "longdesc": "Giant Arachnomorphs hatched by nexus abilities don't count."
+      "longdesc": "Haruspexes spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -2104,8 +2104,8 @@ const list: C.Achievement[] = [
   {
     "name": "centipede1",
     "l": {
-      "description": "Hatch $REQUIRED chilopodomorphs",
-      "label": "centipede",
+      "description": "Spawn $REQUIRED trygons",
+      "label": "tunnel vision",
       "longdesc": ""
     },
     "points": 10,
@@ -2125,8 +2125,8 @@ const list: C.Achievement[] = [
   {
     "name": "centipede2",
     "l": {
-      "description": "Hatch $REQUIRED chilopodomorphs",
-      "label": "millipede",
+      "description": "Spawn $REQUIRED trygons",
+      "label": "underground",
       "longdesc": ""
     },
     "points": 10,
@@ -2146,9 +2146,9 @@ const list: C.Achievement[] = [
   {
     "name": "centipede3",
     "l": {
-      "description": "Hatch $REQUIRED chilopodomorphs",
+      "description": "Spawn $REQUIRED trygons",
       "label": "missile command",
-      "longdesc": "Chilopodomorphs hatched by nexus abilities don't count."
+      "longdesc": "Trygons spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -2167,8 +2167,8 @@ const list: C.Achievement[] = [
   {
     "name": "wasp1",
     "l": {
-      "description": "Hatch $REQUIRED wasps",
-      "label": "aldrin",
+      "description": "Spawn $REQUIRED harpies",
+      "label": "shriek",
       "longdesc": ""
     },
     "points": 10,
@@ -2188,7 +2188,7 @@ const list: C.Achievement[] = [
   {
     "name": "wasp2",
     "l": {
-      "description": "Hatch $REQUIRED wasps",
+      "description": "Spawn $REQUIRED harpies",
       "label": "lightyear",
       "longdesc": ""
     },
@@ -2209,9 +2209,9 @@ const list: C.Achievement[] = [
   {
     "name": "wasp3",
     "l": {
-      "description": "Hatch $REQUIRED wasps",
+      "description": "Spawn $REQUIRED harpies",
       "label": "kill",
-      "longdesc": "Wasps hatched by nexus abilities don't count."
+      "longdesc": "Harpies spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -2230,7 +2230,7 @@ const list: C.Achievement[] = [
   {
     "name": "devourer1",
     "l": {
-      "description": "Hatch $REQUIRED devourers",
+      "description": "Spawn $REQUIRED mawlocs",
       "label": "these things fly, right?",
       "longdesc": ""
     },
@@ -2251,7 +2251,7 @@ const list: C.Achievement[] = [
   {
     "name": "devourer2",
     "l": {
-      "description": "Hatch $REQUIRED devourers",
+      "description": "Spawn $REQUIRED mawlocs",
       "label": "or do they burrow?",
       "longdesc": ""
     },
@@ -2272,9 +2272,9 @@ const list: C.Achievement[] = [
   {
     "name": "devourer3",
     "l": {
-      "description": "Hatch $REQUIRED devourers",
-      "label": "sometimes they drain energy",
-      "longdesc": "Devourers hatched by nexus abilities don't count."
+      "description": "Spawn $REQUIRED mawlocs",
+      "label": "terror from the deep",
+      "longdesc": "Mawlocs spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -2293,8 +2293,8 @@ const list: C.Achievement[] = [
   {
     "name": "goon1",
     "l": {
-      "description": "Hatch $REQUIRED goons",
-      "label": "new year's",
+      "description": "Spawn $REQUIRED hive tyrants",
+      "label": "tyranny",
       "longdesc": ""
     },
     "points": 10,
@@ -2314,8 +2314,8 @@ const list: C.Achievement[] = [
   {
     "name": "goon2",
     "l": {
-      "description": "Hatch $REQUIRED goons",
-      "label": "adam and",
+      "description": "Spawn $REQUIRED hive tyrants",
+      "label": "wings of the swarm",
       "longdesc": ""
     },
     "points": 10,
@@ -2335,9 +2335,9 @@ const list: C.Achievement[] = [
   {
     "name": "goon3",
     "l": {
-      "description": "Hatch $REQUIRED goons",
-      "label": "all hallows'",
-      "longdesc": "Goons hatched by nexus abilities don't count."
+      "description": "Spawn $REQUIRED hive tyrants",
+      "label": "swarmlord",
+      "longdesc": "Hive tyrants spawned by psychic powers don't count."
     },
     "points": 10,
     "requires": [
@@ -2356,7 +2356,7 @@ const list: C.Achievement[] = [
   {
     "name": "nexus1",
     "l": {
-      "description": "Build $REQUIRED nexus",
+      "description": "Grow $REQUIRED synapse nodes",
       "label": "phenomenal cosmic power",
       "longdesc": ""
     },
@@ -2377,7 +2377,7 @@ const list: C.Achievement[] = [
   {
     "name": "nexus2",
     "l": {
-      "description": "Build 5 nexus",
+      "description": "Grow 5 synapse nodes",
       "label": "power overwhelming",
       "longdesc": ""
     },
@@ -2500,8 +2500,8 @@ const list: C.Achievement[] = [
     "name": "therightquestion",
     "l": {
       "description": "Ask the right question",
-      "label": "signs point to no",
-      "longdesc": "trying is the first step towards failure"
+      "label": "signs point to yes",
+      "longdesc": "The secret's out."
     },
     "points": 0,
     "requires": [

@@ -12,20 +12,20 @@ angular.module('swarmApp').directive 'tutorial', (game) ->
       <button ng-if="showCloseButton()" type="button" class="close" data-dismiss="alert"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
 
       <div ng-if="tutStep() == 1">
-        <p>Welcome to Swarm Simulator. Starting with just a few larvae and a small pile of meat, grow a massive swarm of giant bugs.</p>
-        <p>Your brood starts its life with a small pile of meat and a single larva-producing hatchery. Larvae mutate into other units. Begin your growth by using your meat and larvae to hatch some <a href="#/unit/drone">drones</a>.</p>
+        <p>Welcome to TyraSwarm. A splinter of a hive fleet has made planetfall. Starting with just a few larvae and a small pile of biomass, grow a swarm that will devour this world - and the next.</p>
+        <p>Your brood starts its life with a small pile of biomass and a single larva-producing hatchery. The Hive Mind morphs larvae into other organisms. Begin your growth by using your biomass and larvae to spawn some <a href="#/unit/ripper">rippers</a>.</p>
       </div>
-      <p ng-if="tutStep() == 2">You lead a small brood of worker drones. Drones gather meat. Use this meat to build more drones and expand your brood.</p>
-      <p ng-if="tutStep() == 3">You lead a small brood of worker drones. Once you have plenty of meat, upgrade your hatchery to produce more larvae by selecting '<a href="#/unit/larva">larvae</a>' and spending some meat.</p>
-      <p ng-if="tutStep() == 11">A <span class="glyphicon glyphicon-circle-arrow-up"></span> appears when you have enough meat to upgrade your hatchery.</p>
-      <p ng-if="tutStep() == 4">You lead a small brood of worker drones. They long for a <a href="#/unit/queen">queen</a>. You must sacrifice many drones to hatch a queen, but once born, your queen will slowly hatch drones without consuming meat or larvae.</p>
-      <p ng-if="tutStep() == 5">Hatch more queens to grow your swarm. Hatching drones with the "Twin Drones" upgrade will allow you to rapidly raise more queens.</p>
-      <p ng-if="tutStep() == 6">Queens have rapidly grown your swarm, and your growth demands more <a href="#/unit/territory">territory</a>. Begin capturing <a href="#/unit/territory">territory</a> by building military units - swarmlings or stingers.</p>
-      <p ng-if="tutStep() == 7">Your warriors have slowly begun securing territory. Continue expanding your military.</p>
-      <p ng-if="tutStep() == 8">Your warriors have captured a lot of territory, and soon you can secure your first expansion. Expansions increase larva production. Select '<a href="#/unit/larva">larvae</a>' to expand.</p>
-      <p ng-if="tutStep() == 9">Expansion is the key to growing your swarm rapidly. Build a large military to expand your territory and produce more larvae. Build more queens and, eventually, nests to produce more meat for your military.</p>
+      <p ng-if="tutStep() == 2">You command a small swarm of rippers. Rippers harvest biomass. Use this biomass to spawn more rippers and expand your brood.</p>
+      <p ng-if="tutStep() == 3">You command a small swarm of rippers. Once you have plenty of biomass, upgrade your hatchery to produce more larvae by selecting '<a href="#/unit/larva">larvae</a>' and spending some biomass.</p>
+      <p ng-if="tutStep() == 11">A <span class="glyphicon glyphicon-circle-arrow-up"></span> appears when you have enough biomass to upgrade your hatchery.</p>
+      <p ng-if="tutStep() == 4">You command a small swarm of rippers. The Hive Mind demands a <a href="#/unit/tervigon">tervigon</a>. You must sacrifice many rippers to spawn a tervigon, but once born, your tervigon will slowly spawn rippers without consuming biomass or larvae.</p>
+      <p ng-if="tutStep() == 5">Spawn more tervigons to grow your swarm. Spawning rippers with the "Twin Rippers" upgrade will allow you to rapidly raise more tervigons.</p>
+      <p ng-if="tutStep() == 6">Tervigons have rapidly grown your swarm, and your hunger demands more <a href="#/unit/territory">territory</a>. Begin infesting <a href="#/unit/territory">territory</a> by spawning warrior organisms - hormagaunts or gargoyles.</p>
+      <p ng-if="tutStep() == 7">Your warrior organisms have slowly begun infesting territory. Continue expanding your swarm.</p>
+      <p ng-if="tutStep() == 8">Your warrior organisms have infested a lot of territory, and soon you can secure your first expansion. Expansions increase larva production. Select '<a href="#/unit/larva">larvae</a>' to expand.</p>
+      <p ng-if="tutStep() == 9">Expansion is the key to growing your swarm rapidly. Spawn a vast swarm of warriors to expand your territory and produce more larvae. Spawn more tervigons and, eventually, brood chambers to produce more biomass for your warriors.</p>
 
-      <p ng-if="tutStep() == 10">Your swarm has grown large enough to <b>ascend</b> - gain even greater power and restart on a new world! Take a look at the <a href="#/unit/mutagen">mutagen tab</a>.</p>
+      <p ng-if="tutStep() == 10">Your swarm has grown large enough to <b>ascend</b> - devour this world, steal its genetic code, and move on to the next! Take a look at the <a href="#/unit/mutagen">mutagen tab</a>.</p>
       <p ng-if="tutStep() == 100">Congratulations on your first ascension! Mutations can make your swarm much more powerful. Mutagen you haven't spent yet will produce some larvae - don't spend it all right away!</p>
     </div>
   """

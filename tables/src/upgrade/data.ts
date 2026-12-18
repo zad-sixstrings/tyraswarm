@@ -115,7 +115,7 @@ const list: C.Upgrade[] = [
   {
     "name": "cocooning",
     "l": {
-      "description": "Allows your larvae to encase themselves within cocoons. Cocooned larvae cannot mutate into other units, and can still be cloned by Clone Larvae. You may cocoon and uncocoon your larvae whenever you wish.",
+      "description": "Allows your larvae to encase themselves within cocoons. Cocooned larvae cannot morph into other organisms, and can still be cloned by Clone Larvae. You may cocoon and uncocoon your larvae whenever you wish.",
       "label": "cocooning",
       "lol": ""
     },
@@ -139,8 +139,8 @@ const list: C.Upgrade[] = [
   {
     "name": "droneprod",
     "l": {
-      "description": "Drones gather more meat.",
-      "label": "faster drones",
+      "description": "Rippers harvest more biomass.",
+      "label": "faster rippers",
       "lol": ""
     },
     "class": "upgrade",
@@ -170,8 +170,8 @@ const list: C.Upgrade[] = [
   {
     "name": "queenprod",
     "l": {
-      "description": "Queens produce more drones.",
-      "label": "faster queens",
+      "description": "Tervigons produce more rippers.",
+      "label": "faster tervigons",
       "lol": ""
     },
     "class": "upgrade",
@@ -201,8 +201,8 @@ const list: C.Upgrade[] = [
   {
     "name": "nestprod",
     "l": {
-      "description": "Nests produce more queens.",
-      "label": "faster nests",
+      "description": "Brood chambers produce more tervigons.",
+      "label": "faster brood chambers",
       "lol": ""
     },
     "class": "upgrade",
@@ -232,8 +232,8 @@ const list: C.Upgrade[] = [
   {
     "name": "greaterqueenprod",
     "l": {
-      "description": "Greater queens produce more nests.",
-      "label": "faster greater queens",
+      "description": "Norn queens produce more brood chambers.",
+      "label": "faster norn queens",
       "lol": ""
     },
     "class": "upgrade",
@@ -263,8 +263,8 @@ const list: C.Upgrade[] = [
   {
     "name": "hiveprod",
     "l": {
-      "description": "Hives produce more greater queens.",
-      "label": "faster hives",
+      "description": "Capillary towers produce more norn queens.",
+      "label": "faster capillary towers",
       "lol": ""
     },
     "class": "upgrade",
@@ -294,8 +294,8 @@ const list: C.Upgrade[] = [
   {
     "name": "hivequeenprod",
     "l": {
-      "description": "Hive queens produce more hives.",
-      "label": "faster hive queens",
+      "description": "Dominatrices produce more capillary towers.",
+      "label": "faster dominatrices",
       "lol": ""
     },
     "class": "upgrade",
@@ -325,8 +325,8 @@ const list: C.Upgrade[] = [
   {
     "name": "empressprod",
     "l": {
-      "description": "Hive empresses produce more hive queens.",
-      "label": "faster hive empresses",
+      "description": "Hive ships produce more dominatrices.",
+      "label": "faster hive ships",
       "lol": ""
     },
     "class": "upgrade",
@@ -356,8 +356,8 @@ const list: C.Upgrade[] = [
   {
     "name": "prophetprod",
     "l": {
-      "description": "Neuroprophets produce more hive empresses.",
-      "label": "faster neuroprophets",
+      "description": "Neurothropes produce more hive ships.",
+      "label": "faster neurothropes",
       "lol": ""
     },
     "class": "upgrade",
@@ -387,8 +387,8 @@ const list: C.Upgrade[] = [
   {
     "name": "goddessprod",
     "l": {
-      "description": "Hive neurons produce more neuroprophets.",
-      "label": "faster hive neurons",
+      "description": "Zoanthropes produce more neurothropes.",
+      "label": "faster zoanthropes",
       "lol": ""
     },
     "class": "upgrade",
@@ -418,8 +418,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheonprod",
     "l": {
-      "description": "Neural clusters produce more hive neurons.",
-      "label": "faster neural clusters",
+      "description": "Maleceptors produce more zoanthropes.",
+      "label": "faster maleceptors",
       "lol": ""
     },
     "class": "upgrade",
@@ -449,8 +449,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheon2prod",
     "l": {
-      "description": "Hive networks produce more neural clusters.",
-      "label": "faster hive networks",
+      "description": "Psychic choirs produce more maleceptors.",
+      "label": "faster psychic choirs",
       "lol": ""
     },
     "class": "upgrade",
@@ -480,8 +480,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheon3prod",
     "l": {
-      "description": "Lesser hive minds produce more hive networks.",
-      "label": "faster lesser hive minds",
+      "description": "Shadows in the warp produce more psychic choirs.",
+      "label": "faster shadows in the warp",
       "lol": ""
     },
     "class": "upgrade",
@@ -511,8 +511,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheon4prod",
     "l": {
-      "description": "Hive minds produce more lesser hive minds.",
-      "label": "faster hive minds",
+      "description": "Hive consciousnesses produce more shadows in the warp.",
+      "label": "faster hive consciousnesses",
       "lol": ""
     },
     "class": "upgrade",
@@ -542,8 +542,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheon5prod",
     "l": {
-      "description": "Arch-minds produce more hive minds.",
-      "label": "faster arch-minds",
+      "description": "Gestalts produce more hive consciousnesses.",
+      "label": "faster gestalts",
       "lol": ""
     },
     "class": "upgrade",
@@ -573,8 +573,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmindprod",
     "l": {
-      "description": "Overminds produce more arch-minds.",
-      "label": "faster overminds",
+      "description": "Hive minds produce more gestalts.",
+      "label": "faster hive minds",
       "lol": ""
     },
     "class": "upgrade",
@@ -604,8 +604,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind2prod",
     "l": {
-      "description": "Overmind IIs produce more overminds.",
-      "label": "faster overmind IIs",
+      "description": "Hive mind IIs produce more hive minds.",
+      "label": "faster hive mind IIs",
       "lol": ""
     },
     "class": "upgrade",
@@ -635,8 +635,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind3prod",
     "l": {
-      "description": "Overmind IIIs produce more overmind IIs.",
-      "label": "faster overmind IIIs",
+      "description": "Hive mind IIIs produce more hive mind IIs.",
+      "label": "faster hive mind IIIs",
       "lol": ""
     },
     "class": "upgrade",
@@ -666,8 +666,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind4prod",
     "l": {
-      "description": "Overmind IVs produce more overmind IIIs.",
-      "label": "faster overmind IVs",
+      "description": "Hive mind IVs produce more hive mind IIIs.",
+      "label": "faster hive mind IVs",
       "lol": ""
     },
     "class": "upgrade",
@@ -697,8 +697,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind5prod",
     "l": {
-      "description": "Overmind Vs produce more overmind IVs.",
-      "label": "faster overmind Vs",
+      "description": "Hive mind Vs produce more hive mind IVs.",
+      "label": "faster hive mind Vs",
       "lol": ""
     },
     "class": "upgrade",
@@ -728,8 +728,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind6prod",
     "l": {
-      "description": "Overmind VIs produce more overmind Vs.",
-      "label": "faster overmind VIs",
+      "description": "Hive mind VIs produce more hive mind Vs.",
+      "label": "faster hive mind VIs",
       "lol": ""
     },
     "class": "upgrade",
@@ -759,8 +759,8 @@ const list: C.Upgrade[] = [
   {
     "name": "dronetwin",
     "l": {
-      "description": "Multiple drones hatch from each larva. (This does not affect queen production.)",
-      "label": "twin drones",
+      "description": "Multiple rippers are spawned from each larva. (This does not affect tervigon production.)",
+      "label": "twin rippers",
       "lol": ""
     },
     "class": "upgrade",
@@ -790,8 +790,8 @@ const list: C.Upgrade[] = [
   {
     "name": "queentwin",
     "l": {
-      "description": "Multiple queens hatch from each larva. (This does not affect nest production.)",
-      "label": "twin queens",
+      "description": "Multiple tervigons are spawned from each larva. (This does not affect brood chamber production.)",
+      "label": "twin tervigons",
       "lol": ""
     },
     "class": "upgrade",
@@ -821,8 +821,8 @@ const list: C.Upgrade[] = [
   {
     "name": "nesttwin",
     "l": {
-      "description": "Multiple nests are constructed from each larva. (This does not affect greater queen production.)",
-      "label": "twin nests",
+      "description": "Multiple brood chambers are grown from each larva. (This does not affect norn queen production.)",
+      "label": "twin brood chambers",
       "lol": ""
     },
     "class": "upgrade",
@@ -852,8 +852,8 @@ const list: C.Upgrade[] = [
   {
     "name": "greaterqueentwin",
     "l": {
-      "description": "Multiple greater queens hatch from each larva. (This does not affect hive production.)",
-      "label": "twin greater queens",
+      "description": "Multiple norn queens are spawned from each larva. (This does not affect capillary tower production.)",
+      "label": "twin norn queens",
       "lol": ""
     },
     "class": "upgrade",
@@ -883,8 +883,8 @@ const list: C.Upgrade[] = [
   {
     "name": "hivetwin",
     "l": {
-      "description": "Multiple hives are constructed from each larva. (This does not affect hive queen production.)",
-      "label": "twin hives",
+      "description": "Multiple capillary towers are grown from each larva. (This does not affect dominatrix production.)",
+      "label": "twin capillary towers",
       "lol": ""
     },
     "class": "upgrade",
@@ -914,8 +914,8 @@ const list: C.Upgrade[] = [
   {
     "name": "hivequeentwin",
     "l": {
-      "description": "Multiple hive queens hatch from each larva. (This does not affect hive empress production.)",
-      "label": "twin hive queens",
+      "description": "Multiple dominatrices are spawned from each larva. (This does not affect hive ship production.)",
+      "label": "twin dominatrices",
       "lol": ""
     },
     "class": "upgrade",
@@ -945,8 +945,8 @@ const list: C.Upgrade[] = [
   {
     "name": "empresstwin",
     "l": {
-      "description": "Multiple hive empresses hatch from each larva. (This does not affect neuroprophet production.)",
-      "label": "twin hive empresses",
+      "description": "Multiple hive ships are grown from each larva. (This does not affect neurothrope production.)",
+      "label": "twin hive ships",
       "lol": ""
     },
     "class": "upgrade",
@@ -976,8 +976,8 @@ const list: C.Upgrade[] = [
   {
     "name": "prophettwin",
     "l": {
-      "description": "Multiple neuroprophets hatch from each larva. (This does not affect hive neuron production.)",
-      "label": "twin neuroprophets",
+      "description": "Multiple neurothropes are grown from each larva. (This does not affect zoanthrope production.)",
+      "label": "twin neurothropes",
       "lol": ""
     },
     "class": "upgrade",
@@ -1007,8 +1007,8 @@ const list: C.Upgrade[] = [
   {
     "name": "goddesstwin",
     "l": {
-      "description": "Multiple hive neurons are created from each larva. (This does not affect neural cluster production.)",
-      "label": "twin hive neurons",
+      "description": "Multiple zoanthropes are grown from each larva. (This does not affect maleceptor production.)",
+      "label": "twin zoanthropes",
       "lol": ""
     },
     "class": "upgrade",
@@ -1038,8 +1038,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheontwin",
     "l": {
-      "description": "Multiple neural clusters are created from each larva. (This does not affect hive network production.)",
-      "label": "twin neural clusters",
+      "description": "Multiple maleceptors are grown from each larva. (This does not affect psychic choir production.)",
+      "label": "twin maleceptors",
       "lol": ""
     },
     "class": "upgrade",
@@ -1069,8 +1069,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheon2twin",
     "l": {
-      "description": "Multiple hive networks are created from each larva. (This does not affect lesser hive mind production.)",
-      "label": "twin hive networks",
+      "description": "Multiple psychic choirs are grown from each larva. (This does not affect shadow in the warp production.)",
+      "label": "twin psychic choirs",
       "lol": ""
     },
     "class": "upgrade",
@@ -1100,8 +1100,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheon3twin",
     "l": {
-      "description": "Multiple lesser hive minds are created from each larva. (This does not affect hive mind production.)",
-      "label": "twin lesser hive minds",
+      "description": "Multiple shadows in the warp are grown from each larva. (This does not affect hive consciousness production.)",
+      "label": "twin shadows in the warp",
       "lol": ""
     },
     "class": "upgrade",
@@ -1131,8 +1131,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheon4twin",
     "l": {
-      "description": "Multiple hive minds are created from each larva. (This does not affect arch-mind production.)",
-      "label": "twin hive minds",
+      "description": "Multiple hive consciousnesses are grown from each larva. (This does not affect gestalt production.)",
+      "label": "twin hive consciousnesses",
       "lol": ""
     },
     "class": "upgrade",
@@ -1162,8 +1162,8 @@ const list: C.Upgrade[] = [
   {
     "name": "pantheon5twin",
     "l": {
-      "description": "Multiple arch-minds are created from each larva. (This does not affect overmind production.)",
-      "label": "twin arch-minds",
+      "description": "Multiple gestalts are grown from each larva. (This does not affect hive mind production.)",
+      "label": "twin gestalts",
       "lol": ""
     },
     "class": "upgrade",
@@ -1193,8 +1193,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmindtwin",
     "l": {
-      "description": "Multiple overminds are created from each larva. (This does not affect overmind II production.)",
-      "label": "twin overminds",
+      "description": "Multiple hive minds are grown from each larva. (This does not affect hive mind II production.)",
+      "label": "twin hive minds",
       "lol": ""
     },
     "class": "upgrade",
@@ -1224,8 +1224,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind2twin",
     "l": {
-      "description": "Multiple overmind IIs are created from each larva. (This does not affect overmind III production.)",
-      "label": "twin overmind IIs",
+      "description": "Multiple hive mind IIs are grown from each larva. (This does not affect hive mind III production.)",
+      "label": "twin hive mind IIs",
       "lol": ""
     },
     "class": "upgrade",
@@ -1255,8 +1255,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind3twin",
     "l": {
-      "description": "Multiple overmind IIIs are created from each larva. (This does not affect overmind IV production.)",
-      "label": "twin overmind IIIs",
+      "description": "Multiple hive mind IIIs are grown from each larva. (This does not affect hive mind IV production.)",
+      "label": "twin hive mind IIIs",
       "lol": ""
     },
     "class": "upgrade",
@@ -1286,8 +1286,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind4twin",
     "l": {
-      "description": "Multiple overmind IVs are created from each larva. (This does not affect overmind V production.)",
-      "label": "twin overmind IVs",
+      "description": "Multiple hive mind IVs are grown from each larva. (This does not affect hive mind V production.)",
+      "label": "twin hive mind IVs",
       "lol": ""
     },
     "class": "upgrade",
@@ -1317,8 +1317,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind5twin",
     "l": {
-      "description": "Multiple overmind Vs are created from each larva. (This does not affect overmind VI production.)",
-      "label": "twin overmind Vs",
+      "description": "Multiple hive mind Vs are grown from each larva. (This does not affect hive mind VI production.)",
+      "label": "twin hive mind Vs",
       "lol": ""
     },
     "class": "upgrade",
@@ -1348,8 +1348,8 @@ const list: C.Upgrade[] = [
   {
     "name": "overmind6twin",
     "l": {
-      "description": "Multiple overmind VIs are created from each larva.",
-      "label": "twin overmind VIs",
+      "description": "Multiple hive mind VIs are grown from each larva.",
+      "label": "twin hive mind VIs",
       "lol": ""
     },
     "class": "upgrade",
@@ -1364,8 +1364,8 @@ const list: C.Upgrade[] = [
   {
     "name": "swarmlingtwin",
     "l": {
-      "description": "Multiple swarmlings hatch from each larva.",
-      "label": "twin swarmlings",
+      "description": "Multiple hormagaunts are spawned from each larva.",
+      "label": "twin hormagaunts",
       "lol": ""
     },
     "class": "upgrade",
@@ -1394,8 +1394,8 @@ const list: C.Upgrade[] = [
   {
     "name": "stingertwin",
     "l": {
-      "description": "Multiple stingers hatch from each larva.",
-      "label": "twin stingers",
+      "description": "Multiple gargoyles are spawned from each larva.",
+      "label": "twin gargoyles",
       "lol": ""
     },
     "class": "upgrade",
@@ -1424,8 +1424,8 @@ const list: C.Upgrade[] = [
   {
     "name": "spidertwin",
     "l": {
-      "description": "Multiple arachnomorphs hatch from each larva.",
-      "label": "twin arachnomorphs",
+      "description": "Multiple lictors are spawned from each larva.",
+      "label": "twin lictors",
       "lol": ""
     },
     "class": "upgrade",
@@ -1454,8 +1454,8 @@ const list: C.Upgrade[] = [
   {
     "name": "mosquitotwin",
     "l": {
-      "description": "Multiple culicimorphs hatch from each larva.",
-      "label": "twin culicimorphs",
+      "description": "Multiple venomthropes are spawned from each larva.",
+      "label": "twin venomthropes",
       "lol": ""
     },
     "class": "upgrade",
@@ -1484,8 +1484,8 @@ const list: C.Upgrade[] = [
   {
     "name": "locusttwin",
     "l": {
-      "description": "Multiple locusts hatch from each larva.",
-      "label": "twin locusts",
+      "description": "Multiple genestealers are spawned from each larva.",
+      "label": "twin genestealers",
       "lol": ""
     },
     "class": "upgrade",
@@ -1514,8 +1514,8 @@ const list: C.Upgrade[] = [
   {
     "name": "roachtwin",
     "l": {
-      "description": "Multiple roaches hatch from each larva.",
-      "label": "twin roaches",
+      "description": "Multiple carnifexes are spawned from each larva.",
+      "label": "twin carnifexes",
       "lol": ""
     },
     "class": "upgrade",
@@ -1544,8 +1544,8 @@ const list: C.Upgrade[] = [
   {
     "name": "giantspidertwin",
     "l": {
-      "description": "Multiple giant arachnomorphs hatch from each larva.",
-      "label": "twin giant arachnomorphs",
+      "description": "Multiple haruspexes are spawned from each larva.",
+      "label": "twin haruspexes",
       "lol": ""
     },
     "class": "upgrade",
@@ -1574,8 +1574,8 @@ const list: C.Upgrade[] = [
   {
     "name": "centipedetwin",
     "l": {
-      "description": "Multiple chilopodomorphs hatch from each larva.",
-      "label": "twin chilopodomorphs",
+      "description": "Multiple trygons are spawned from each larva.",
+      "label": "twin trygons",
       "lol": ""
     },
     "class": "upgrade",
@@ -1604,8 +1604,8 @@ const list: C.Upgrade[] = [
   {
     "name": "wasptwin",
     "l": {
-      "description": "Multiple wasps hatch from each larva.",
-      "label": "twin wasps",
+      "description": "Multiple harpies are spawned from each larva.",
+      "label": "twin harpies",
       "lol": ""
     },
     "class": "upgrade",
@@ -1634,8 +1634,8 @@ const list: C.Upgrade[] = [
   {
     "name": "devourertwin",
     "l": {
-      "description": "Multiple devourers hatch from each larva.",
-      "label": "twin devourers",
+      "description": "Multiple mawlocs are spawned from each larva.",
+      "label": "twin mawlocs",
       "lol": ""
     },
     "class": "upgrade",
@@ -1664,8 +1664,8 @@ const list: C.Upgrade[] = [
   {
     "name": "goontwin",
     "l": {
-      "description": "Multiple goons hatch from each larva.",
-      "label": "twin goons",
+      "description": "Multiple hive tyrants are spawned from each larva.",
+      "label": "twin hive tyrants",
       "lol": ""
     },
     "class": "upgrade",
@@ -1695,7 +1695,7 @@ const list: C.Upgrade[] = [
     "name": "swarmlingempower",
     "l": {
       "description": "-",
-      "label": "empower swarmlings",
+      "label": "empower hormagaunts",
       "lol": ""
     },
     "class": "upgrade",
@@ -1741,7 +1741,7 @@ const list: C.Upgrade[] = [
     "name": "stingerempower",
     "l": {
       "description": "-",
-      "label": "empower stingers",
+      "label": "empower gargoyles",
       "lol": ""
     },
     "class": "upgrade",
@@ -1787,7 +1787,7 @@ const list: C.Upgrade[] = [
     "name": "spiderempower",
     "l": {
       "description": "-",
-      "label": "empower arachnomorphs",
+      "label": "empower lictors",
       "lol": ""
     },
     "class": "upgrade",
@@ -1833,7 +1833,7 @@ const list: C.Upgrade[] = [
     "name": "mosquitoempower",
     "l": {
       "description": "-",
-      "label": "empower culicimorphs",
+      "label": "empower venomthropes",
       "lol": ""
     },
     "class": "upgrade",
@@ -1879,7 +1879,7 @@ const list: C.Upgrade[] = [
     "name": "locustempower",
     "l": {
       "description": "-",
-      "label": "empower locusts",
+      "label": "empower genestealers",
       "lol": ""
     },
     "class": "upgrade",
@@ -1925,7 +1925,7 @@ const list: C.Upgrade[] = [
     "name": "roachempower",
     "l": {
       "description": "-",
-      "label": "empower roaches",
+      "label": "empower carnifexes",
       "lol": ""
     },
     "class": "upgrade",
@@ -1971,7 +1971,7 @@ const list: C.Upgrade[] = [
     "name": "giantspiderempower",
     "l": {
       "description": "-",
-      "label": "empower giant arachnomorphs",
+      "label": "empower haruspexes",
       "lol": ""
     },
     "class": "upgrade",
@@ -2017,7 +2017,7 @@ const list: C.Upgrade[] = [
     "name": "centipedeempower",
     "l": {
       "description": "-",
-      "label": "empower chilopodomorphs",
+      "label": "empower trygons",
       "lol": ""
     },
     "class": "upgrade",
@@ -2063,7 +2063,7 @@ const list: C.Upgrade[] = [
     "name": "waspempower",
     "l": {
       "description": "-",
-      "label": "empower wasps",
+      "label": "empower harpies",
       "lol": ""
     },
     "class": "upgrade",
@@ -2109,7 +2109,7 @@ const list: C.Upgrade[] = [
     "name": "devourerempower",
     "l": {
       "description": "-",
-      "label": "empower devourers",
+      "label": "empower mawlocs",
       "lol": "hey, that rhymes"
     },
     "class": "upgrade",
@@ -2155,7 +2155,7 @@ const list: C.Upgrade[] = [
     "name": "goonempower",
     "l": {
       "description": "-",
-      "label": "empower goons",
+      "label": "empower hive tyrants",
       "lol": ""
     },
     "class": "upgrade",
@@ -2200,8 +2200,8 @@ const list: C.Upgrade[] = [
   {
     "name": "nexus1",
     "l": {
-      "description": "Build your first nexus, which generates energy and allows you to cast basic spells.",
-      "label": "construct nexus",
+      "description": "Grow your first synapse node, which generates energy and allows you to unleash basic psychic powers.",
+      "label": "grow synapse node",
       "lol": ""
     },
     "class": "upgrade",
@@ -2236,8 +2236,8 @@ const list: C.Upgrade[] = [
   {
     "name": "nexus2",
     "l": {
-      "description": "Build your second nexus, which generates more energy and unlocks several more special abilities.",
-      "label": "construct nexus",
+      "description": "Grow your second synapse node, which generates more energy and unlocks several more psychic powers.",
+      "label": "grow synapse node",
       "lol": ""
     },
     "class": "upgrade",
@@ -2281,8 +2281,8 @@ const list: C.Upgrade[] = [
   {
     "name": "nexus3",
     "l": {
-      "description": "Build your third nexus, generating even more energy and unlocking more advanced spells.",
-      "label": "construct nexus",
+      "description": "Grow your third synapse node, generating even more energy and unlocking more advanced powers.",
+      "label": "grow synapse node",
       "lol": ""
     },
     "class": "upgrade",
@@ -2331,8 +2331,8 @@ const list: C.Upgrade[] = [
   {
     "name": "nexus4",
     "l": {
-      "description": "Build your fourth nexus, generating even more energy and unlocking some of the most advanced spells available to your swarm.",
-      "label": "construct nexus",
+      "description": "Grow your fourth synapse node, generating even more energy and unlocking some of the most advanced powers available to your hive fleet.",
+      "label": "grow synapse node",
       "lol": ""
     },
     "class": "upgrade",
@@ -2381,8 +2381,8 @@ const list: C.Upgrade[] = [
   {
     "name": "nexus5",
     "l": {
-      "description": "Build your fifth and final nexus. All spells and abilities are unlocked. Your spellcasters cannot channel energy from more than five nexus; this is the limit of their power.",
-      "label": "construct nexus",
+      "description": "Grow your fifth and final synapse node. All psychic powers are unlocked. Your synapse creatures cannot channel energy from more than five nodes; this is the limit of their power.",
+      "label": "grow synapse node",
       "lol": ""
     },
     "class": "upgrade",
@@ -2502,7 +2502,7 @@ const list: C.Upgrade[] = [
     "name": "meatrush",
     "l": {
       "description": "-",
-      "label": "meat rush",
+      "label": "biomass rush",
       "lol": ""
     },
     "class": "ability",
@@ -2670,7 +2670,7 @@ const list: C.Upgrade[] = [
     "name": "mutatebat",
     "l": {
       "description": "",
-      "label": "mutate bats",
+      "label": "mutate malanthropes",
       "lol": ""
     },
     "class": "upgrade",
@@ -2928,7 +2928,7 @@ const list: C.Upgrade[] = [
     "name": "mutatenexus",
     "l": {
       "description": "",
-      "label": "mutate lepidoptera",
+      "label": "mutate psychneuein",
       "lol": ""
     },
     "class": "upgrade",
@@ -3014,7 +3014,7 @@ const list: C.Upgrade[] = [
     "name": "mutatemeat",
     "l": {
       "description": "",
-      "label": "mutate meat",
+      "label": "mutate biomass",
       "lol": ""
     },
     "class": "upgrade",
@@ -3057,7 +3057,7 @@ const list: C.Upgrade[] = [
     "name": "clonearmy",
     "l": {
       "description": "-",
-      "label": "house of mirrors",
+      "label": "ymgarl replication",
       "lol": ""
     },
     "class": "ability",

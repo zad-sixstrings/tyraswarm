@@ -227,7 +227,7 @@ angular.module('swarmApp').value 'UNIT_LIMIT', '1e100000'
 # global keyboard shortcuts
 angular.module('swarmApp').run (hotkeys, $location) ->
   locationKeys = [
-    ['m', '/tab/meat', 'Open the meat tab']
+    ['m', '/tab/meat', 'Open the biomass tab']
     ['l', '/tab/larva', 'Open the larva tab']
     ['t', '/tab/territory', 'Open the territory tab']
     ['e', '/tab/energy', 'Open the energy tab']

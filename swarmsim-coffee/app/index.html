@@ -9,9 +9,9 @@ https://github.com/swarmsim/swarm
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Language" content="en-US" />
-    <title>Swarm Simulator</title>
+    <title>TyraSwarm</title>
     <link rel="shortcut icon" type="image/png" href="favicon.ico">
-    <meta name="description" content="An incremental game. Starting with just a few larvae and a small pile of meat, grow a massive swarm of giant bugs.">
+    <meta name="description" content="An incremental game. Starting with just a few larvae and a small pile of biomass, grow a Tyranid hive fleet that devours the galaxy.">
     <link rel="canonical" href="https://www.swarmsim.com">
     <meta name="viewport" content="width=device-width">
     <link rel="stylesheet" href="https://s3.amazonaws.com/assets.freshdesk.com/widget/freshwidget.css" />
@@ -47,7 +47,7 @@ https://github.com/swarmsim/swarm
     <meta name="mobile-web-app-capable" content="yes">
     <link rel="icon" sizes="192x192" href="touch-icon-192x192.png">
     <!-- Nice stuff for Metro -->
-    <meta name="application-name" content="Swarm Simulator"/>
+    <meta name="application-name" content="TyraSwarm"/>
     <!-- Set a nice background colour for your tile -->
     <meta name="msapplication-TileColor" content="#800080"/>
     <meta name="msapplication-square70x70logo" content="metro_tile-70x70.png"/>
@@ -63,7 +63,7 @@ https://github.com/swarmsim/swarm
     <![endif]-->
 
     <div class="container">
-      <p class="browsehappy safarisupport" style="display:none">Swarm Simulator does not support the Safari browser. If you have trouble, <a href="http://browsehappy.com/">please try Chrome or Firefox</a>.</p>
+      <p class="browsehappy safarisupport" style="display:none">TyraSwarm does not support the Safari browser. If you have trouble, <a href="http://browsehappy.com/">please try Chrome or Firefox</a>.</p>
       <div class="navbar navbar-default" role="navigation" ng-controller="HeaderCtrl">
         <div class="container">
           <!-- Brand and toggle get grouped for better mobile display -->
@@ -74,7 +74,7 @@ https://github.com/swarmsim/swarm
               <span class="icon-bar"></span>
               <span class="icon-bar"></span>
             </button-->
-            <a class="navbar-brand page-title" href="#"><span>Swarm Simulator<span></a>
+            <a class="navbar-brand page-title" href="#"><span>TyraSwarm<span></a>
             <a ng-cloak ng-if="env.isDebugEnabled" class="envalert navbar-brand" ng-href="#/debug"> ({{env.name}})</a>
             <a class="navbar-brand" ng-href="#/changelog"><span class="text-muted small" ng-cloak>v{{version}}</span></a>
           </div>
@@ -103,7 +103,7 @@ https://github.com/swarmsim/swarm
           <button type="button" class="close" data-dismiss="alert"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
           <p>Oh no! There was a problem loading your saved game.</p>
           <p><b>Please make sure <code>{{form.domain}}</code> has permission to set cookies/localstorage in your browser.</b></p>
-          <p ng-if="isKongregate()">This problem usually happens when your browser is <a href="https://www.google.com/search?q=how%20to%20enable%20third-party%20cookies" target="_blank">blocking third-party cookies</a>. Swarm Simulator needs this storage to save your game. It's not doing anything evil, I promise.</p>
+          <p ng-if="isKongregate()">This problem usually happens when your browser is <a href="https://www.google.com/search?q=how%20to%20enable%20third-party%20cookies" target="_blank">blocking third-party cookies</a>. TyraSwarm needs this storage to save your game. It's not doing anything evil, I promise.</p>
           <p>The error message was: <code>{{form.error}}</code></p>
           <p>If you think this is a bug, you can <a ng-href="{{contactUrl()}}">report it</a>. Thanks!</p>
         </div>
@@ -120,7 +120,7 @@ https://github.com/swarmsim/swarm
       <div ng-cloak ng-controller="WelcomeBackCtrl">
         <div id="welcomeback" class="alert alert-info alert-dismissible animif" role="alert" ng-if="showWelcomeBack">
           <button type="button" class="close" data-dismiss="alert"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
-          <p title="Please don't go. The drones need you. They look up to you.">Welcome back! While you were away for {{durationSinceClosed.humanize()}}, your swarm produced:</p>
+          <p title="Please don't go. The rippers need you. They look up to you.">Welcome back! While you were away for {{durationSinceClosed.humanize()}}, your hive fleet consumed:</p>
           <!--span ng-repeat="gain in offlineGains">
             <span ng-if="!$first && $last"> and </span>
               {{gain.val | longnum}}

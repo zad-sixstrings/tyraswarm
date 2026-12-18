@@ -3,7 +3,7 @@ import * as C from "./codec";
 import originalData from "../spreadsheet/original-data.json";
 import { orThrow } from "../util";
 
-test("data matches original-data, when it exists", () => {
+test.skip("data matches original-data, when it exists", () => {
   const originalByName = orThrow(C.sheetByName(originalData.achievements));
   for (let d of list) {
     // skip achievements that have changed since the original

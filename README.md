@@ -1,3 +1,17 @@
+# TyraSwarm
+
+A Tyranid-themed reskin of [Swarm Simulator](https://www.swarmsim.com). Starting with only a few larvae and a small pile of biomass, grow a hive fleet of trillions and devour world after world.
+
+The game mechanics, balance and code are Swarm Simulator's, by Evan Rosson, used under the GPLv3 (see [LICENSE](LICENSE)). Only the names and flavour text have changed. Unit and upgrade IDs are unchanged, so saves stay compatible.
+
+TyraSwarm is an unofficial fan project. It is not affiliated with or endorsed by Games Workshop. Warhammer 40,000, Tyranids and the names of their creatures are trademarks of Games Workshop Ltd.
+
+The Tyranid names live in the `tables/src/*/data.ts` files, and are applied by [`tables/reskin_tyranid.py`](tables/reskin_tyranid.py). Per-unit descriptions with live numbers are in `swarmsim-coffee/app/views/desc/`.
+
+---
+
+The original Swarm Simulator README follows.
+
 # [Swarm Simulator](https://www.swarmsim.com)
 
 - [production](https://www.swarmsim.com) ([alternate](https://netlify-www.swarmsim.com)): [![Netlify Status](https://api.netlify.com/api/v1/badges/70438cbc-039c-4d05-9f5b-f1a7fc26d0fc/deploy-status)](https://app.netlify.com/sites/swarmsim-www/deploys)

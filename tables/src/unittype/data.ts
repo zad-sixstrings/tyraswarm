@@ -28,13 +28,13 @@ const list: C.Unittype[] = [
     "name": "meat",
     "tab": "meat",
     "l": {
-      "description": "All of your swarm's creatures eat meat.",
-      "label": "meat",
-      "plural": "meat",
-      "lol": "These days, the most enlightened and best-looking swarms prefer meat substitutes. Which swarms are those, you ask? Don’t worry, they’ll tell you.",
-      "verb": "gather",
-      "verbing": "gathering",
-      "verbone": "gathers"
+      "description": "Raw organic matter. Every creature of the hive fleet is built from biomass, and every world is just more of it.",
+      "label": "biomass",
+      "plural": "biomass",
+      "lol": "All flesh is the Hive Mind's. It simply hasn't collected yet.",
+      "verb": "harvest",
+      "verbing": "harvesting",
+      "verbone": "harvests"
     },
     "requires": [
       {
@@ -51,7 +51,7 @@ const list: C.Unittype[] = [
     "name": "larva",
     "tab": "larva",
     "l": {
-      "description": "The children of your swarm. These young creatures morph into other adult units.",
+      "description": "Unformed spawn of the hive fleet. The Hive Mind shapes them into whatever organism the swarm needs.",
       "label": "larva",
       "plural": "larvae",
       "lol": "Why not \"larvas\", English?",
@@ -109,9 +109,9 @@ const list: C.Unittype[] = [
       "label": "territory",
       "plural": "territory",
       "lol": "",
-      "verb": "capture",
-      "verbing": "capturing",
-      "verbone": "captures"
+      "verb": "infest",
+      "verbing": "infesting",
+      "verbone": "infests"
     },
     "requires": [
       {
@@ -199,9 +199,9 @@ const list: C.Unittype[] = [
     "tab": "energy",
     "l": {
       "description": "-",
-      "label": "nexus",
-      "plural": "nexus",
-      "lol": "There was a lot more to magic, as Hairy quickly found out, than waving your antennae and saying a few funny words.",
+      "label": "synapse node",
+      "plural": "synapse nodes",
+      "lol": "A small, glowing knot of the Shadow in the Warp. Do not stare directly into it.",
       "verb": "",
       "verbing": "",
       "verbone": ""
@@ -297,9 +297,9 @@ const list: C.Unittype[] = [
     "tab": "mutagen",
     "l": {
       "description": "-",
-      "label": "mutagen (inactive)",
-      "plural": "mutagen (inactive)",
-      "lol": "Near comatose, no exercise / Don't tag my toe, I'm still alive",
+      "label": "mutagen (unabsorbed)",
+      "plural": "mutagen (unabsorbed)",
+      "lol": "Stolen genetic code, waiting in the reclamation pools to be digested.",
       "verb": "",
       "verbing": "",
       "verbone": ""
@@ -366,13 +366,13 @@ const list: C.Unittype[] = [
     "name": "drone",
     "tab": "meat",
     "l": {
-      "description": "Drones are the lowest class of worker in your swarm. They continuously gather meat to feed your swarm.",
-      "label": "drone",
-      "plural": "drones",
-      "lol": "Not to be confused with probes or mules.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "Rippers are the smallest and simplest organisms of the hive fleet. Writhing swarms of them strip the land of biomass to feed the swarm.",
+      "label": "ripper",
+      "plural": "rippers",
+      "lol": "Lots of teeth. Very little brain.",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -403,13 +403,13 @@ const list: C.Unittype[] = [
     "name": "queen",
     "tab": "meat",
     "l": {
-      "description": "Queens rule over your swarm's workers.",
-      "label": "queen",
-      "plural": "queens",
-      "lol": "I want to ride my bicycle / I want to ride my bike / I want to ride my bicycle / I want to ride it where I like",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "Huge brood-creatures that spawn rippers from their swollen birthing sacs.",
+      "label": "tervigon",
+      "plural": "tervigons",
+      "lol": "Mother of thousands. Literally.",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -449,13 +449,13 @@ const list: C.Unittype[] = [
     "name": "nest",
     "tab": "meat",
     "l": {
-      "description": "Nests provide space and support for your swarm's queens.",
-      "label": "nest",
-      "plural": "nests",
-      "lol": "They also have fancy temperature controls.",
-      "verb": "build",
-      "verbing": "building",
-      "verbone": "builds"
+      "description": "Living chambers of chitin and sinew where tervigons gestate.",
+      "label": "brood chamber",
+      "plural": "brood chambers",
+      "lol": "Warm, damp, and smells exactly how you'd expect.",
+      "verb": "grow",
+      "verbing": "growing",
+      "verbone": "grows"
     },
     "requires": [
       {
@@ -504,13 +504,13 @@ const list: C.Unittype[] = [
     "name": "greaterqueen",
     "tab": "meat",
     "l": {
-      "description": "Greater queens rule over the lesser queens of very large swarms.",
-      "label": "greater queen",
-      "plural": "greater queens",
-      "lol": "Can't think of a name? Pick another creature and slap \"greater\" in front of it!",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "Vast bio-engineering organisms. Norn queens sculpt new brood chambers from raw biomass.",
+      "label": "norn queen",
+      "plural": "norn queens",
+      "lol": "Can't think of a name? Pick another creature and make it enormous!",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -550,13 +550,13 @@ const list: C.Unittype[] = [
     "name": "hive",
     "tab": "meat",
     "l": {
-      "description": "Hives are huge structures crafted from meat and the bodies of thousands of queens. They allow your swarm to grow even faster.",
-      "label": "hive",
-      "plural": "hives",
-      "lol": "Serve the hive. Feel the groove. I control the way you move.",
-      "verb": "build",
-      "verbing": "building",
-      "verbone": "builds"
+      "description": "Colossal feeding towers that reach from the hive ships to the surface below, siphoning biomass into orbit. Norn queens are born within them.",
+      "label": "capillary tower",
+      "plural": "capillary towers",
+      "lol": "The world tilts, slightly, as its oceans are drunk away.",
+      "verb": "raise",
+      "verbing": "raising",
+      "verbone": "raises"
     },
     "requires": [
       {
@@ -596,13 +596,13 @@ const list: C.Unittype[] = [
     "name": "hivequeen",
     "tab": "meat",
     "l": {
-      "description": "Hive queens oversee the production of hives in the largest swarms.",
-      "label": "hive queen",
-      "plural": "hive queens",
+      "description": "The synaptic overseers of a hive fleet's living ships, directing the growth of new capillary towers.",
+      "label": "dominatrix",
+      "plural": "dominatrices",
       "lol": "Managers managing managers managing managers.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -642,10 +642,10 @@ const list: C.Unittype[] = [
     "name": "empress",
     "tab": "meat",
     "l": {
-      "description": "The mightiest creature to rule over your swarm so far.",
-      "label": "hive empress",
-      "plural": "hive empresses",
-      "lol": "On her thorax and on her forewing she has this name written: queen of queens and lady of ladies.",
+      "description": "Living void-craft the size of cities. The mightiest organisms your hive fleet has grown so far.",
+      "label": "hive ship",
+      "plural": "hive ships",
+      "lol": "There is no 'inside'. There is only 'stomach'.",
       "verb": "grow",
       "verbing": "growing",
       "verbone": "grows"
@@ -683,10 +683,10 @@ const list: C.Unittype[] = [
     "name": "prophet",
     "tab": "meat",
     "l": {
-      "description": "Your prophets foresee the guidance of a higher power, a greater being - yet, the heavens have fallen silent.",
-      "label": "neuroprophet",
-      "plural": "neuroprophets",
-      "lol": "Heavens and goddesses and pantheons never really made much sense for a swarm, did they?",
+      "description": "Psychic organisms that channel the will of the Hive Mind - yet, for now, they hear only silence.",
+      "label": "neurothrope",
+      "plural": "neurothropes",
+      "lol": "Heavens and goddesses never really made much sense for a swarm, did they?",
       "verb": "grow",
       "verbing": "growing",
       "verbone": "grows"
@@ -724,10 +724,10 @@ const list: C.Unittype[] = [
     "name": "goddess",
     "tab": "meat",
     "l": {
-      "description": "Neurons are the building blocks of a greater hive intelligence.",
-      "label": "hive neuron",
-      "plural": "hive neurons",
-      "lol": "Thanks, Neuronerd. Miss you.",
+      "description": "Floating brains wrapped in psychic power. They are the building blocks of a greater hive intelligence.",
+      "label": "zoanthrope",
+      "plural": "zoanthropes",
+      "lol": "Big brain. Tiny body. Relatable.",
       "verb": "grow",
       "verbing": "growing",
       "verbone": "grows"
@@ -765,10 +765,10 @@ const list: C.Unittype[] = [
     "name": "pantheon",
     "tab": "meat",
     "l": {
-      "description": "Groups of neurons begin to exert mild psychic powers, influencing the minds of lesser creatures in your swarm.",
-      "label": "neural cluster",
-      "plural": "neural clusters",
-      "lol": "Their trick for avoiding cluster headaches is to avoid having a head.",
+      "description": "Clusters of synaptic tissue that broadcast crushing psychic waves, bending the minds of lesser organisms.",
+      "label": "maleceptor",
+      "plural": "maleceptors",
+      "lol": "Their trick for avoiding headaches is to be the headache.",
       "verb": "grow",
       "verbing": "growing",
       "verbone": "grows"
@@ -806,10 +806,10 @@ const list: C.Unittype[] = [
     "name": "pantheon2",
     "tab": "meat",
     "l": {
-      "description": "Networking your hive's neurons allows them to coordinate their actions, much as a single entity would.",
-      "label": "hive network",
-      "plural": "hive networks",
-      "lol": "Networks also allow them to play games and watch videos of ...uh, cats.",
+      "description": "Thousands of synapse creatures linked in a single psychic harmony, acting as one entity.",
+      "label": "psychic choir",
+      "plural": "psychic choirs",
+      "lol": "They only know one song. You do not want to hear it.",
       "verb": "grow",
       "verbing": "growing",
       "verbone": "grows"
@@ -847,10 +847,10 @@ const list: C.Unittype[] = [
     "name": "pantheon3",
     "tab": "meat",
     "l": {
-      "description": "Your neural networks have finally formed a single greater intelligence, primitive though it may be. The psychic powers of lesser hive minds are great enough to directly control several hundred lesser members of your swarm.",
-      "label": "lesser hive mind",
-      "plural": "lesser hive minds",
-      "lol": "Hey, \"lesser\" works just as well as \"greater\" for naming things!",
+      "description": "Your synaptic choirs have formed a single, primitive intelligence. Its shadow smothers the warp, and its psychic might directly controls several hundred lesser organisms.",
+      "label": "shadow in the warp",
+      "plural": "shadows in the warp",
+      "lol": "Astropaths really hate this one.",
       "verb": "grow",
       "verbing": "growing",
       "verbone": "grows"
@@ -888,10 +888,10 @@ const list: C.Unittype[] = [
     "name": "pantheon4",
     "tab": "meat",
     "l": {
-      "description": "Mature hive minds control thousands of lesser members of your swarm, and their capacity for intelligent planning is dramatically improved.",
-      "label": "hive mind",
-      "plural": "hive minds",
-      "lol": "Do hive minds have hives on their minds? Sounds painful.",
+      "description": "Mature hive consciousnesses control thousands of lesser organisms, and their capacity for planning is dramatically improved.",
+      "label": "hive consciousness",
+      "plural": "hive consciousnesses",
+      "lol": "Do hive consciousnesses dream of electric rippers?",
       "verb": "grow",
       "verbing": "growing",
       "verbone": "grows"
@@ -929,9 +929,9 @@ const list: C.Unittype[] = [
     "name": "pantheon5",
     "tab": "meat",
     "l": {
-      "description": "Multiple hive minds merge their collective consciousness into a single greater being.",
-      "label": "arch-mind",
-      "plural": "arch-minds",
+      "description": "Multiple hive consciousnesses merge into a single, greater being.",
+      "label": "gestalt",
+      "plural": "gestalts",
       "lol": "By your powers combined...",
       "verb": "grow",
       "verbing": "growing",
@@ -970,10 +970,10 @@ const list: C.Unittype[] = [
     "name": "overmind",
     "tab": "meat",
     "l": {
-      "description": "The Overmind psychically controls the actions of every member of your swarm, including all of the lesser hive minds. Building more physical manifestations of the Overmind merely increases its influence; all belong to the same being, the same greater intelligence. Your swarm now exists to serve the will of its Overmind.",
-      "label": "overmind",
-      "plural": "overminds",
-      "lol": "SO much cooler than that infested human, even if she did win.",
+      "description": "The Hive Mind psychically controls every organism of your hive fleet. Growing more manifestations merely increases its influence; all belong to the same being, the same insatiable hunger. Your swarm now exists to serve the will of the Hive Mind.",
+      "label": "hive mind",
+      "plural": "hive minds",
+      "lol": "It has no name. It needs no name. It is hungry.",
       "verb": "grow",
       "verbing": "growing",
       "verbone": "grows"
@@ -1011,9 +1011,9 @@ const list: C.Unittype[] = [
     "name": "overmind2",
     "tab": "meat",
     "l": {
-      "description": "Eternity lies ahead of us, and behind. Have you drunk your fill?",
-      "label": "overmind II",
-      "plural": "overmind IIs",
+      "description": "The Great Devourer stirs. Galaxies are only a meal; this is only an appetiser.",
+      "label": "hive mind II",
+      "plural": "hive mind IIs",
       "lol": "And here's where I ran out of ideas.",
       "verb": "grow",
       "verbing": "growing",
@@ -1052,9 +1052,9 @@ const list: C.Unittype[] = [
     "name": "overmind3",
     "tab": "meat",
     "l": {
-      "description": "Eternity lies ahead of us, and behind. Have you drunk your fill?",
-      "label": "overmind III",
-      "plural": "overmind IIIs",
+      "description": "The Great Devourer stirs. Galaxies are only a meal; this is only an appetiser.",
+      "label": "hive mind III",
+      "plural": "hive mind IIIs",
       "lol": "And here's where I ran out of ideas.",
       "verb": "grow",
       "verbing": "growing",
@@ -1093,9 +1093,9 @@ const list: C.Unittype[] = [
     "name": "overmind4",
     "tab": "meat",
     "l": {
-      "description": "Eternity lies ahead of us, and behind. Have you drunk your fill?",
-      "label": "overmind IV",
-      "plural": "overmind IVs",
+      "description": "The Great Devourer stirs. Galaxies are only a meal; this is only an appetiser.",
+      "label": "hive mind IV",
+      "plural": "hive mind IVs",
       "lol": "And here's where I ran out of ideas.",
       "verb": "grow",
       "verbing": "growing",
@@ -1134,9 +1134,9 @@ const list: C.Unittype[] = [
     "name": "overmind5",
     "tab": "meat",
     "l": {
-      "description": "Eternity lies ahead of us, and behind. Have you drunk your fill?",
-      "label": "overmind V",
-      "plural": "overmind Vs",
+      "description": "The Great Devourer stirs. Galaxies are only a meal; this is only an appetiser.",
+      "label": "hive mind V",
+      "plural": "hive mind Vs",
       "lol": "And here's where I ran out of ideas.",
       "verb": "grow",
       "verbing": "growing",
@@ -1175,9 +1175,9 @@ const list: C.Unittype[] = [
     "name": "overmind6",
     "tab": "meat",
     "l": {
-      "description": "Eternity lies ahead of us, and behind. Have you drunk your fill?",
-      "label": "overmind VI",
-      "plural": "overmind VIs",
+      "description": "The Great Devourer stirs. Galaxies are only a meal; this is only an appetiser.",
+      "label": "hive mind VI",
+      "plural": "hive mind VIs",
       "lol": "And here's where I ran out of ideas.",
       "verb": "grow",
       "verbing": "growing",
@@ -1216,13 +1216,13 @@ const list: C.Unittype[] = [
     "name": "swarmling",
     "tab": "territory",
     "l": {
-      "description": "Your swarm's smallest and weakest warriors. They use their teeth and claws to attack foes, and can be vicious in large numbers.",
-      "label": "swarmling",
-      "plural": "swarmlings",
-      "lol": "Groups of six at the wrong time are pretty vicious too.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "The most numerous warriors of the hive fleet. Hormagaunts slash at foes with scything talons, and are vicious in large numbers.",
+      "label": "hormagaunt",
+      "plural": "hormagaunts",
+      "lol": "For every one you kill, ten more were already on their way.",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1257,13 +1257,13 @@ const list: C.Unittype[] = [
     "name": "stinger",
     "tab": "territory",
     "l": {
-      "description": "Weak flying warriors. They roam in packs, attacking any threats with venomous stingers.",
-      "label": "stinger",
-      "plural": "stingers",
+      "description": "Weak flying warriors. They blot out the sky in flocks, spitting venom and flesh-borer beetles.",
+      "label": "gargoyle",
+      "plural": "gargoyles",
       "lol": "Reasonably smart critters - they consistently earn a 3.0 GPA.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1298,13 +1298,13 @@ const list: C.Unittype[] = [
     "name": "spider",
     "tab": "territory",
     "l": {
-      "description": "Terrifying eight-legged beasts who leap upon their prey, ensnare it in sticky traps, and finally liquify it into a delicious beverage.",
-      "label": "arachnomorph",
-      "plural": "arachnomorphs",
-      "lol": "Four legs good. Eight legs better.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "Chameleonic stalkers that lurk unseen, then strike from ambush with barbed flesh-hooks and feeder tendrils.",
+      "label": "lictor",
+      "plural": "lictors",
+      "lol": "Four legs good. Six talons better.",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1339,13 +1339,13 @@ const list: C.Unittype[] = [
     "name": "mosquito",
     "tab": "territory",
     "l": {
-      "description": "These hated creatures feast on the blood of their victims, and spread disease to larger prey they cannot kill outright.",
-      "label": "culicimorph",
-      "plural": "culicimorphs",
-      "lol": "These guys really suck.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "Drifting horrors wreathed in toxic spore clouds, poisoning larger prey they cannot kill outright.",
+      "label": "venomthrope",
+      "plural": "venomthropes",
+      "lol": "These guys really stink.",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1380,13 +1380,13 @@ const list: C.Unittype[] = [
     "name": "locust",
     "tab": "territory",
     "l": {
-      "description": "Groups of hungry locusts devour any creature that makes the mistake of standing in their way.",
-      "label": "locust",
-      "plural": "locusts",
-      "lol": "Preceded by fiery hail, followed by darkness.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "Swift, ripping killers whose claws can carve through armour. Anything in their path is devoured.",
+      "label": "genestealer",
+      "plural": "genestealers",
+      "lol": "Preceded by a cult, followed by a fleet.",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1421,13 +1421,13 @@ const list: C.Unittype[] = [
     "name": "roach",
     "tab": "territory",
     "l": {
-      "description": "The hard shell of the roach makes it a fearsome opponent; it is nearly impossible to kill.",
-      "label": "roach",
-      "plural": "roaches",
-      "lol": "ROOSTERS.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "Living battering rams encased in thick chitin. A carnifex is nearly impossible to kill.",
+      "label": "carnifex",
+      "plural": "carnifexes",
+      "lol": "Screaming killers, they're called. They earned it.",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1462,13 +1462,13 @@ const list: C.Unittype[] = [
     "name": "giantspider",
     "tab": "territory",
     "l": {
-      "description": "The larger, and more fearsome, cousin of the arachnomorph.",
-      "label": "giant arachnomorph",
-      "plural": "giant arachnomorphs",
+      "description": "Gigantic devouring beasts that scoop up their prey with whiplash tongues and swallow it whole.",
+      "label": "haruspex",
+      "plural": "haruspexes",
       "lol": "Rest assured that you do not swallow eight of these per year while sleeping.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1503,13 +1503,13 @@ const list: C.Unittype[] = [
     "name": "centipede",
     "tab": "territory",
     "l": {
-      "description": "Swift wormlike creatures with hundreds of legs and an extremely venomous bite.",
-      "label": "chilopodomorph",
-      "plural": "chilopodomorphs",
+      "description": "Enormous serpentine burrowers that tunnel beneath the enemy lines, crackling with bio-electricity.",
+      "label": "trygon",
+      "plural": "trygons",
       "lol": "Hi Mom!",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1544,13 +1544,13 @@ const list: C.Unittype[] = [
     "name": "wasp",
     "tab": "territory",
     "l": {
-      "description": "An advanced cousin of the stinger, wasps are far more aggressive and much better hunters.",
-      "label": "wasp",
-      "plural": "wasps",
-      "lol": "I can't beelieve you're actually reading this.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "description": "Shrieking winged monsters, far more aggressive than gargoyles and much better hunters.",
+      "label": "harpy",
+      "plural": "harpies",
+      "lol": "I can't believe you're actually reading this.",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1585,13 +1585,13 @@ const list: C.Unittype[] = [
     "name": "devourer",
     "tab": "territory",
     "l": {
-      "description": "Huge burrowing worms, devourers appear from beneath the earth to swallow their prey before it can react.",
-      "label": "devourer",
-      "plural": "devourers",
+      "description": "Huge burrowing horrors that erupt from beneath the earth to swallow their prey before it can react.",
+      "label": "mawloc",
+      "plural": "mawlocs",
       "lol": "Extra fun in hardcore leagues and fractured maps.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1626,13 +1626,13 @@ const list: C.Unittype[] = [
     "name": "goon",
     "tab": "territory",
     "l": {
-      "description": "Goons cannot fly on their own, but instead use metal to construct powerful flying exoskeletons that rule the skies.",
-      "label": "goon",
-      "plural": "goons",
+      "description": "Winged synaptic monsters that rule the skies and lead the swarm into battle by force of will.",
+      "label": "hive tyrant",
+      "plural": "hive tyrants",
       "lol": "They like spreadsheets too.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1668,12 +1668,12 @@ const list: C.Unittype[] = [
     "tab": "energy",
     "l": {
       "description": "-",
-      "label": "nightbug",
-      "plural": "nightbugs",
+      "label": "warp leech",
+      "plural": "warp leeches",
       "lol": "Often seen in the company of an ice fairy, a singing sparrow, and a ball of darkness.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1706,12 +1706,12 @@ const list: C.Unittype[] = [
     "tab": "energy",
     "l": {
       "description": "-",
-      "label": "lepidoptera",
-      "plural": "lepidoptera",
+      "label": "psychneuein",
+      "plural": "psychneuein",
       "lol": "on the one ton temple bell / a moon-moth, folded into sleep, / sits still.",
-      "verb": "hatch",
-      "verbing": "hatching",
-      "verbone": "hatches"
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1744,12 +1744,12 @@ const list: C.Unittype[] = [
     "tab": "energy",
     "l": {
       "description": "-",
-      "label": "bat",
-      "plural": "bats",
-      "lol": "\"Bats aren't bugs!!\" \"Look, who's giving this report? You chowderheads... or me?!\"",
-      "verb": "raise",
-      "verbing": "raising",
-      "verbone": "raises"
+      "label": "malanthrope",
+      "plural": "malanthropes",
+      "lol": "\"Malanthropes aren't bugs!!\" \"Look, who's giving this report? You chowderheads... or me?!\"",
+      "verb": "spawn",
+      "verbing": "spawning",
+      "verbone": "spawns"
     },
     "requires": [
       {
@@ -1818,8 +1818,8 @@ const list: C.Unittype[] = [
     "tab": "mutagen",
     "l": {
       "description": "-",
-      "label": "bat mutation",
-      "plural": "bat mutations",
+      "label": "malanthrope mutation",
+      "plural": "malanthrope mutations",
       "lol": "",
       "verb": "mutate",
       "verbing": "mutating",
@@ -2068,8 +2068,8 @@ const list: C.Unittype[] = [
     "tab": "mutagen",
     "l": {
       "description": "-",
-      "label": "lepidoptera mutation",
-      "plural": "lepidoptera mutations",
+      "label": "psychneuein mutation",
+      "plural": "psychneuein mutations",
       "lol": "",
       "verb": "mutate",
       "verbing": "mutating",
@@ -2225,8 +2225,8 @@ const list: C.Unittype[] = [
     "tab": "mutagen",
     "l": {
       "description": "-",
-      "label": "meat mutation",
-      "plural": "meat mutations",
+      "label": "biomass mutation",
+      "plural": "biomass mutations",
       "lol": "",
       "verb": "mutate",
       "verbing": "mutating",

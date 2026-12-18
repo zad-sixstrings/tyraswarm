@@ -1,8 +1,8 @@
 <p title="Also creates heroic turtles.">Allows mutation, increasing the power of each member of your swarm.</p>
 
-<p>To activate mutagen, your swarm must <b>ascend</b> - restart on a new world. Space travel is too harsh for most of your swarm, but mutagen strengthens a few of your swarm's larvae for the trip to their new planet. All the descendents of these larvae - your new swarm - will benefit from mutagen's power.</p>
+<p>Mutagen is genetic code stolen from the prey your swarm has devoured. To activate it, your hive fleet must <b>ascend</b> - devour this world down to its bedrock and move on to the next. Your organisms are reabsorbed into the hive ships for the voyage, and the stolen code is woven into the new swarm that is seeded on the next world.</p>
 
-<p>Ascending will activate {{game.unit('premutagen').count()|longnum}} new mutagen. Your swarm has infested {{game.unit('ascension').count()|longnum}} new worlds so far.</p>
+<p>Ascending will activate {{game.unit('premutagen').count()|longnum}} new mutagen. Your hive fleet has devoured {{game.unit('ascension').count()|longnum}} new worlds so far.</p>
 <p>Ascending now will cost {{game.ascendCost()|longnum}} energy. Spend energy elsewhere to reduce this cost; you've spent {{game.ascendEnergySpent()|longnum}} energy.</p>
 <div class="progress" style="margin-bottom:0">
   <div ng-if="game.ascendCostCapDiff().greaterThan(0)" class="progress-bar progress-bar-danger pull-right" role="progressbar" aria-valuenow="{{game.ascendCostCapDiff()}}" aria-valuemin="0" aria-valuemax="{{game.ascendCost()}}" ng-style="{width:game.ascendCostCapDiff().dividedBy(game.ascendCost()).times(100)+'%'}">
@@ -12,7 +12,7 @@
     {{game.unit('energy').count()|longnum}} energy, {{game.ascendCostPercent()|percent:0}}<span ng-if="game.ascendCostCapDiff().lessThanOrEqualTo(0) && game.ascendCostPercent().lessThan(1)">: {{game.ascendCostDurationMoment()|duration}}</span>
   </div>
 </div>
-<p><button title="" ng-click="commands.ascend({game:game})" class="btn btn-primary" ng-class="{disabled:game.ascendCost().greaterThan(game.unit('energy').count())}">Ascend - activate mutagen and restart</button></p>
+<p><button title="" ng-click="commands.ascend({game:game})" class="btn btn-primary" ng-class="{disabled:game.ascendCost().greaterThan(game.unit('energy').count())}">Ascend - devour this world and move on</button></p>
 <p ng-if="options.showAdvancedUnitData()"><button title="" ng-click="game.session.state.watched={}" class="btn btn-default">Reset upgrade notifiers <span class="small disabled glyphicon glyphicon-circle-arrow-up"></span></button></p>
 
 <div>
