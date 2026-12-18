@@ -8,6 +8,8 @@ TyraSwarm is an unofficial fan project. It is not affiliated with or endorsed by
 
 The Tyranid names live in the `tables/src/*/data.ts` files, and are applied by [`tables/reskin_tyranid.py`](tables/reskin_tyranid.py). Per-unit descriptions with live numbers are in `swarmsim-coffee/app/views/desc/`.
 
+A rewrite in Svelte lives in [`web/`](web/README.md): a new interface, a world you watch being devoured, and new mechanics on top of the same engine (prey worlds, hive fleets, prey events, Reclamation milestones and the genetic codex). It runs with just Node: `cd web && npm install && npm run dev`.
+
 ---
 
 The original Swarm Simulator README follows.

@@ -1,0 +1,165 @@
+:root {
+  /* palette: Leviathan bone and purple, flesh, and the warp */
+  --void: #160b18;
+  --void-deep: #0e0710;
+  --chitin: #3a1d3e;
+  --chitin-raised: #4a2850;
+  --chitin-edge: #5d3463;
+  --bone: #e9dec6;
+  --bone-dim: #b3a58d;
+  --bone-faint: #7d6f7f;
+  --sinew: #a3304a;
+  --sinew-bright: #d4486a;
+  --synapse: #b99cff;
+  --synapse-dim: #7a63b8;
+
+  --font-display: 'Syne', 'Figtree Variable', system-ui, sans-serif;
+  --font-body: 'Figtree Variable', system-ui, sans-serif;
+
+  /* type scale, 1.25 ratio */
+  --step--1: 0.8rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.563rem;
+  --step-3: 1.953rem;
+  --step-4: 2.441rem;
+
+  /* chitin plates: interactive surfaces get asymmetric, carapace-like corners */
+  --plate: 14px 4px 14px 4px;
+  --plate-sm: 9px 3px 9px 3px;
+
+  color-scheme: dark;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  font-feature-settings: 'tnum' 1;
+  color: var(--bone);
+  background: var(--void);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--void);
+}
+/* The glow sits on its own fixed layer: a fixed background on body itself
+   would repaint the whole page on every scroll. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(1200px 700px at 12% -10%, #2a1230 0%, transparent 60%),
+    radial-gradient(900px 600px at 110% 110%, #241027 0%, transparent 55%);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--synapse);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--synapse-dim);
+  color: var(--void);
+}
+
+/* shared button: a chitin plate that brightens when you can afford it */
+.btn {
+  border: 1px solid var(--chitin-edge);
+  background: var(--chitin);
+  color: var(--bone);
+  border-radius: var(--plate-sm);
+  padding: 0.45rem 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background 120ms ease,
+    border-color 120ms ease,
+    transform 80ms ease;
+}
+.btn:hover:not(:disabled) {
+  background: var(--chitin-raised);
+  border-color: var(--bone-dim);
+}
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.btn.primary {
+  background: var(--bone);
+  border-color: var(--bone);
+  color: var(--void);
+}
+.btn.primary:hover:not(:disabled) {
+  background: #fff6e2;
+}
+.btn.psychic {
+  border-color: var(--synapse-dim);
+  box-shadow: inset 0 0 18px -8px var(--synapse);
+}
+.btn.quiet {
+  background: transparent;
+  border-color: transparent;
+  color: var(--bone-dim);
+}
+.btn.quiet:hover:not(:disabled) {
+  color: var(--bone);
+  background: var(--chitin);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
