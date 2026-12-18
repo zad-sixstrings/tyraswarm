@@ -59,7 +59,7 @@
     padding: 0.75rem 0.85rem;
     border-radius: var(--plate);
     border: 1px solid var(--chitin);
-    background: rgba(14, 7, 16, 0.5);
+    background: rgba(16, 7, 26, 0.5);
     cursor: pointer;
   }
   label:hover {

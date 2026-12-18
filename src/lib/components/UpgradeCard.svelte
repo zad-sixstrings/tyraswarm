@@ -64,18 +64,39 @@
 <style>
   .card {
     position: relative;
-    padding: 0.85rem 1rem 0.9rem;
+    padding: 0.9rem 1.1rem 0.95rem 1.25rem;
     border-radius: var(--plate);
-    background: rgba(14, 7, 16, 0.55);
+    background: rgba(16, 7, 26, 0.55);
     border: 1px solid var(--chitin);
     overflow: hidden;
   }
+  /* a vein down the left edge: flesh while it gestates, bone when it can be grown,
+     synapse for psychic powers */
+  .card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--chitin-edge);
+  }
   .card.ready {
     border-color: var(--chitin-edge);
-    background: rgba(58, 29, 62, 0.45);
+    background: linear-gradient(100deg, rgba(70, 34, 79, 0.6), rgba(54, 25, 61, 0.35) 70%);
+    box-shadow: var(--carapace-edge);
+  }
+  .card.ready::before {
+    background: var(--bone);
+    box-shadow: 0 0 10px rgba(239, 226, 196, 0.5);
   }
   .card.psychic.ready {
     border-color: var(--synapse-dim);
+    background: linear-gradient(100deg, rgba(62, 42, 106, 0.55), rgba(44, 26, 74, 0.3) 70%);
+  }
+  .card.psychic.ready::before {
+    background: var(--synapse);
+    box-shadow: 0 0 12px var(--synapse);
   }
   header {
     display: flex;
@@ -126,13 +147,15 @@
     position: absolute;
     left: 0;
     bottom: 0;
-    height: 2px;
+    height: 3px;
     width: calc(var(--p) * 100%);
-    background: var(--sinew);
+    background: linear-gradient(90deg, var(--sinew), var(--sinew-bright));
+    box-shadow: 0 0 8px rgba(224, 74, 114, 0.6);
     transition: width 300ms linear;
   }
   .psychic .meter {
-    background: var(--synapse-dim);
+    background: linear-gradient(90deg, var(--synapse-dim), var(--synapse));
+    box-shadow: 0 0 8px rgba(185, 160, 255, 0.6);
   }
   .throb {
     display: inline-block;
@@ -141,7 +164,7 @@
   @keyframes throb {
     0% {
       transform: scale(1.3);
-      color: #fff6e2;
+      color: var(--bone-bright);
     }
   }
 </style>

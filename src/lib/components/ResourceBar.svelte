@@ -25,7 +25,13 @@
 </script>
 
 <header class="bar">
-  <h1 class="brand">TyraSwarm</h1>
+  <h1 class="brand">
+    <svg class="sigil" viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 2c3 5 9 7 13 7-2 4-3 9-1 14-5-1-9 1-12 7-3-6-7-8-12-7 2-5 1-10-1-14 4 0 10-2 13-7z" />
+      <circle cx="16" cy="16" r="3.2" />
+    </svg>
+    TyraSwarm
+  </h1>
   <ul class="resources">
     {#each items as r (r.name)}
       <li class="res res-{r.name}">
@@ -49,20 +55,40 @@
   .bar {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
-    padding: 0.75rem 1.5rem;
-    border-bottom: 1px solid var(--chitin);
-    background: rgba(17, 8, 19, 0.97);
+    gap: 2rem;
+    padding: 0.7rem 1.5rem;
+    border-bottom: 1px solid rgba(92, 51, 102, 0.55);
+    background: linear-gradient(180deg, rgba(23, 11, 29, 0.96), rgba(23, 11, 29, 0.82));
+    backdrop-filter: blur(14px) saturate(1.2);
+    box-shadow: 0 12px 30px -24px rgba(0, 0, 0, 0.9);
     position: sticky;
     top: 0;
     z-index: 10;
   }
   .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
     font-size: var(--step-1);
     font-weight: 800;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.01em;
     color: var(--bone);
     white-space: nowrap;
+  }
+  .sigil {
+    width: 1.6rem;
+    height: 1.6rem;
+    flex: none;
+  }
+  .sigil path {
+    fill: var(--chitin-raised);
+    stroke: var(--bone-dim);
+    stroke-width: 1.2;
+    stroke-linejoin: round;
+  }
+  .sigil circle {
+    fill: var(--synapse);
+    filter: drop-shadow(0 0 3px var(--synapse));
   }
   .resources {
     display: flex;
@@ -81,8 +107,10 @@
     position: relative;
   }
   .count {
+    font-family: var(--font-display);
     font-weight: 700;
     font-size: var(--step-1);
+    letter-spacing: -0.01em;
   }
   .label {
     color: var(--bone-dim);
@@ -95,13 +123,18 @@
   }
   .res-energy .count {
     color: var(--synapse);
+    text-shadow: 0 0 14px rgba(185, 160, 255, 0.45);
+  }
+  .res-mutagen .count {
+    color: var(--sinew-bright);
   }
   .fill {
     grid-column: 1 / -1;
     height: 3px;
-    margin-top: 3px;
+    margin-top: 4px;
     border-radius: 2px;
     background: linear-gradient(to right, var(--synapse) calc(var(--fill) * 100%), var(--chitin) 0);
+    box-shadow: 0 0 8px -2px rgba(185, 160, 255, 0.6);
   }
   .menu {
     display: flex;

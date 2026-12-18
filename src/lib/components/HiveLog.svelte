@@ -13,10 +13,9 @@
 
 <style>
   h2 {
-    font-size: var(--step--1);
-    font-family: var(--font-body);
-    font-weight: 600;
-    color: var(--bone-faint);
+    font-size: var(--step-0);
+    font-weight: 700;
+    color: var(--synapse);
     margin-bottom: 0.5rem;
   }
   ol {

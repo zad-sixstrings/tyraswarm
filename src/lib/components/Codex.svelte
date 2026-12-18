@@ -75,7 +75,7 @@
     text-align: center;
     border-radius: var(--plate-sm);
     border: 1px solid var(--chitin);
-    background: rgba(14, 7, 16, 0.6);
+    background: rgba(16, 7, 26, 0.6);
     color: var(--bone-faint);
     font-weight: 600;
     cursor: default;

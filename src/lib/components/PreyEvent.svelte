@@ -38,8 +38,11 @@
     border-radius: var(--plate);
     border: 1px solid var(--bone-dim);
     background:
-      radial-gradient(320px 140px at 100% 0%, rgba(212, 72, 106, 0.3), transparent 70%),
-      var(--chitin);
+      radial-gradient(320px 160px at 100% 0%, rgba(224, 74, 114, 0.38), transparent 70%),
+      linear-gradient(160deg, var(--chitin-raised), var(--flesh));
+    box-shadow:
+      var(--carapace-edge),
+      0 0 30px -12px var(--sinew-bright);
     overflow: clip;
     animation: rise 400ms cubic-bezier(0.2, 1.2, 0.4, 1);
   }
@@ -67,6 +70,7 @@
     height: 3px;
     width: calc(var(--f) * 100%);
     background: var(--sinew-bright);
+    box-shadow: 0 0 8px var(--sinew-bright);
     transition: width 100ms linear;
   }
   @keyframes rise {

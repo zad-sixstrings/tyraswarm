@@ -63,12 +63,16 @@
   }
   button:hover {
     color: var(--bone);
-    background: rgba(58, 29, 62, 0.4);
+    background: rgba(54, 25, 61, 0.45);
   }
   button.active {
     color: var(--bone);
     border-left-color: var(--sinew-bright);
-    background: rgba(58, 29, 62, 0.7);
+    background: linear-gradient(90deg, rgba(168, 41, 75, 0.28), rgba(54, 25, 61, 0.7) 45%, rgba(54, 25, 61, 0.35));
+    box-shadow: -6px 0 14px -8px var(--sinew-bright);
+  }
+  button.active .count {
+    color: var(--bone-dim);
   }
   .label {
     font-family: var(--font-display);
@@ -77,6 +81,8 @@
   }
   .count {
     margin-left: auto;
+    font-family: var(--font-display);
+    font-weight: 600;
     font-size: var(--step--1);
     color: var(--bone-faint);
   }

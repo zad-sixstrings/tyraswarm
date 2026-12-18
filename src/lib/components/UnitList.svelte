@@ -41,7 +41,8 @@
   </header>
   <ol>
     {#each rows as r (r.name)}
-      <li>
+      <li class:affordable={r.max && r.max.greaterThan(0)} class:selected={ui.selected === r.name} class:upgradable={r.upgradable}>
+        <span class="node" aria-hidden="true"></span>
         <div
           class="row"
           class:selected={ui.selected === r.name}
@@ -80,11 +81,12 @@
 
 <style>
   header {
-    margin-bottom: 1rem;
+    margin-bottom: 1.1rem;
   }
   h2 {
     font-size: var(--step-3);
     font-weight: 800;
+    letter-spacing: -0.015em;
   }
   header p {
     color: var(--bone-dim);
@@ -92,12 +94,66 @@
     margin-top: 0.35rem;
     font-size: var(--step--1);
   }
+  /* The feeding chain is a spine: each tier hangs off it as a node,
+     the higher tiers above the ones they spawn. */
   ol {
+    --spine-x: 0.55rem;
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
-    gap: 0.35rem;
+    gap: 0.3rem;
+    position: relative;
+  }
+  ol::before {
+    content: '';
+    position: absolute;
+    left: var(--spine-x);
+    top: 1.4rem;
+    bottom: 1.4rem;
+    width: 2px;
+    margin-left: -1px;
+    border-radius: 1px;
+    background: linear-gradient(180deg, var(--chitin-edge), var(--sinew) 85%, var(--chitin-edge));
+    opacity: 0.7;
+  }
+  li {
+    position: relative;
+    padding-left: 1.7rem;
+  }
+  .node {
+    position: absolute;
+    left: var(--spine-x);
+    top: 50%;
+    width: 11px;
+    height: 11px;
+    margin: -5.5px 0 0 -5.5px;
+    border-radius: 50%;
+    background: var(--void);
+    border: 2px solid var(--chitin-edge);
+    transition: background 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+  }
+  /* a short nerve from the spine to the row */
+  .node::after {
+    content: '';
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    width: 0.6rem;
+    height: 1px;
+    background: var(--chitin-edge);
+  }
+  .affordable .node {
+    border-color: var(--bone);
+    background: var(--bone-dim);
+  }
+  .upgradable .node {
+    box-shadow: 0 0 0 3px rgba(185, 160, 255, 0.3), 0 0 10px var(--synapse);
+  }
+  .selected .node {
+    border-color: var(--sinew-bright);
+    background: var(--sinew-bright);
+    box-shadow: 0 0 12px rgba(224, 74, 114, 0.7);
   }
   .row {
     display: flex;
@@ -105,15 +161,16 @@
     gap: 0.4rem;
     border-radius: var(--plate);
     border: 1px solid transparent;
-    background: rgba(58, 29, 62, 0.35);
+    background: rgba(54, 25, 61, 0.28);
     transition: background 120ms ease, border-color 120ms ease;
   }
   .row:hover {
-    background: rgba(58, 29, 62, 0.6);
+    background: rgba(54, 25, 61, 0.6);
   }
   .row.selected {
-    background: var(--chitin);
+    background: linear-gradient(100deg, var(--chitin-raised), rgba(54, 25, 61, 0.55) 70%);
     border-color: var(--chitin-edge);
+    box-shadow: var(--carapace-edge);
   }
   .pick {
     flex: 1;
@@ -143,10 +200,13 @@
     font-size: 0.6em;
     vertical-align: 0.35em;
     margin-left: 0.3rem;
+    text-shadow: 0 0 6px var(--synapse);
   }
   .count {
+    font-family: var(--font-display);
     font-weight: 700;
     font-size: var(--step-1);
+    letter-spacing: -0.01em;
   }
   .sub {
     grid-column: 1 / -1;
@@ -173,7 +233,7 @@
   @keyframes throb {
     0% {
       transform: scale(1.25);
-      color: #fff6e2;
+      color: var(--bone-bright);
       text-shadow: 0 0 12px var(--sinew-bright);
     }
     100% {

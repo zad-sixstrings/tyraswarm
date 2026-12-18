@@ -49,6 +49,14 @@
       beacon: activeEvent(g) !== null,
     };
   });
+
+  // The world's Imperial name is eaten away as the world is: noise below the
+  // threshold is cut out of the letters. Nothing is lost until the swarm lands,
+  // and even a husk keeps enough of its name to be read.
+  let erosion = $derived(world.progress < 0.02 ? 0 : Math.min(0.46, 0.25 + world.progress * 0.22));
+
+  // Where the world-stage boundaries fall on the consumption track
+  const STAGE_MARKS = [0.12, 0.35, 0.6];
 </script>
 
 <ResourceBar />
@@ -56,7 +64,7 @@
 <div class="shell">
   <aside class="hive">
     <div class="world" class:map={ui.worldView === 'map'}>
-      <div class="render">
+      <div class="render" class:globe={ui.worldView === 'globe'} class:beacon={world.beacon}>
       <Planet
         seed={world.seed}
         progress={world.progress}
@@ -74,8 +82,22 @@
       </div>
       </div>
       <div class="caption">
-        <h2>{world.name}</h2>
-        <p class="kind">{world.kind.charAt(0).toUpperCase() + world.kind.slice(1)}, {Math.floor(world.progress * 100)}% consumed</p>
+        <svg class="defs" aria-hidden="true" width="0" height="0">
+          <filter id="erode" x="-5%" y="-20%" width="110%" height="140%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.11" numOctaves="2" seed={world.seed % 97} />
+            <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  9 0 0 0 {1 - 9 * erosion}" result="bite" />
+            <feComposite in="SourceGraphic" in2="bite" operator="in" />
+          </filter>
+        </svg>
+        <h2 class="name" style:filter={erosion ? 'url(#erode)' : null}>{world.name}</h2>
+        <p class="kind">{world.kind.charAt(0).toUpperCase() + world.kind.slice(1)}, <span class="num">{Math.floor(world.progress * 100)}%</span> consumed</p>
+        <div class="track" style:--p={world.progress} aria-hidden="true">
+          <div class="consumed"></div>
+          {#each STAGE_MARKS as m}<span class="mark" class:passed={world.progress >= m} style:--at={m}></span>{/each}
+          {#if world.devouring}
+            {#each RECLAMATION as r, i}<span class="mark minor" class:passed={i < world.milestones} style:--at={consumedAt(r.at)}></span>{/each}
+          {/if}
+        </div>
         <p class="stage"><strong>{world.stage.name}.</strong> {world.stage.text}</p>
         <dl class="mods">
           <div>
@@ -161,6 +183,33 @@
   .render {
     display: grid;
     min-width: 0;
+    position: relative;
+    isolation: isolate;
+  }
+  /* the globe hangs in the Shadow in the Warp: a synapse halo behind it */
+  .render.globe::before {
+    content: '';
+    position: absolute;
+    inset: 2% 2% auto;
+    aspect-ratio: 1;
+    z-index: -1;
+    border-radius: 50%;
+    /* fades out well inside its box: the sidebar scrolls, and would clip a wider glow */
+    background: radial-gradient(closest-side, rgba(185, 160, 255, 0.24), rgba(122, 99, 184, 0.1) 62%, transparent);
+  }
+  /* the map is seen through the eye of a bio-ship: a flesh vignette around its edge */
+  .render:not(.globe)::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    aspect-ratio: 2;
+    border-radius: var(--plate);
+    pointer-events: none;
+    box-shadow:
+      inset 0 0 0 1px rgba(239, 226, 196, 0.14),
+      inset 0 0 28px 6px rgba(23, 11, 29, 0.75);
   }
   .view-toggle {
     display: inline-flex;
@@ -169,7 +218,7 @@
     padding: 2px;
     margin: 0.4rem 0 0.75rem;
     border-radius: 10px 3px 10px 3px;
-    background: rgba(14, 7, 16, 0.6);
+    background: rgba(16, 7, 26, 0.6);
     border: 1px solid var(--chitin);
   }
   .view-toggle button {
@@ -195,16 +244,62 @@
     outline: 2px solid var(--synapse);
     outline-offset: 1px;
   }
-  .caption h2 {
-    font-size: var(--step-2);
-    font-weight: 800;
+  .defs {
+    position: absolute;
+  }
+  .name {
+    font-family: var(--font-imperial);
+    font-weight: 600;
+    font-size: var(--step-4);
+    line-height: 1;
+    letter-spacing: 0.005em;
+    color: var(--bone);
+    text-shadow: 0 2px 0 rgba(16, 7, 26, 0.6);
   }
   .kind {
+    margin-top: 0.3rem;
     color: var(--bone-dim);
     font-size: var(--step--1);
   }
+  /* how much of the world is gone, with the world's stages marked along it */
+  .track {
+    position: relative;
+    height: 6px;
+    margin: 0.55rem 0 0.15rem;
+    border-radius: 3px;
+    background: rgba(16, 7, 26, 0.8);
+    box-shadow: inset 0 0 0 1px var(--chitin);
+  }
+  .consumed {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: calc(var(--p) * 100%);
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--sinew), var(--sinew-bright));
+    box-shadow: 0 0 10px -1px rgba(224, 74, 114, 0.7);
+    transition: width 600ms ease;
+  }
+  .mark {
+    position: absolute;
+    left: calc(var(--at) * 100%);
+    top: -3px;
+    bottom: -3px;
+    width: 2px;
+    margin-left: -1px;
+    border-radius: 1px;
+    background: var(--chitin-edge);
+  }
+  .mark.minor {
+    top: 1px;
+    bottom: 1px;
+    width: 1px;
+    background: rgba(239, 226, 196, 0.3);
+  }
+  .mark.passed {
+    background: var(--bone);
+  }
   .stage {
-    margin-top: 0.5rem;
+    margin-top: 0.6rem;
     color: var(--bone-faint);
     font-size: var(--step--1);
     max-width: 36ch;
@@ -284,6 +379,9 @@
     }
     .view-toggle button {
       padding: 0.3rem 0.5rem;
+    }
+    .name {
+      font-size: var(--step-3);
     }
     .hive :global(.log) {
       display: none;

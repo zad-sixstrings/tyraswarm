@@ -82,7 +82,7 @@
     padding: 0.75rem 0.85rem;
     border-radius: var(--plate);
     border: 1px solid var(--chitin);
-    background: rgba(58, 29, 62, 0.2);
+    background: rgba(54, 25, 61, 0.2);
     overflow: hidden;
   }
   li.earned {

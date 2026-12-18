@@ -146,15 +146,20 @@
     margin-bottom: 0.75rem;
   }
   h2 {
-    font-size: var(--step-4);
+    font-size: var(--step-5);
     font-weight: 800;
-    line-height: 1;
+    line-height: 0.95;
+    letter-spacing: -0.025em;
+    text-shadow: 0 2px 24px rgba(224, 74, 114, 0.18);
   }
   .count {
+    font-family: var(--font-display);
     font-size: var(--step-3);
     font-weight: 700;
+    letter-spacing: -0.02em;
   }
   .of {
+    font-family: var(--font-body);
     font-size: var(--step-0);
     color: var(--bone-faint);
     font-weight: 500;
@@ -173,8 +178,8 @@
   .facts {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem 2rem;
-    margin: 1rem 0;
+    gap: 0.75rem 2rem;
+    margin: 1.25rem 0 1.5rem;
   }
   .facts div {
     display: grid;
@@ -185,13 +190,25 @@
   }
   dd {
     margin: 0;
-    font-weight: 600;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: var(--step-1);
+    letter-spacing: -0.01em;
   }
+  .facts div + div {
+    padding-left: 2rem;
+    border-left: 1px solid var(--chitin);
+  }
+  /* the spawning pool: where you spend, lit from below like a digestion pool */
   .spawn {
-    padding: 1rem 0 1.25rem;
-    border-top: 1px solid var(--chitin);
-    border-bottom: 1px solid var(--chitin);
-    margin-bottom: 1.25rem;
+    padding: 1.1rem 1.25rem 1.25rem;
+    margin: 0 0 1.75rem;
+    border-radius: var(--plate);
+    border: 1px solid var(--chitin);
+    background:
+      radial-gradient(120% 160% at 0% 120%, rgba(168, 41, 75, 0.24), transparent 55%),
+      rgba(42, 19, 49, 0.55);
+    box-shadow: var(--carapace-edge);
   }
   .cost {
     margin-bottom: 0.75rem;
@@ -214,7 +231,7 @@
     width: 7.5rem;
     font: inherit;
     color: var(--bone);
-    background: rgba(14, 7, 16, 0.6);
+    background: rgba(16, 7, 26, 0.7);
     border: 1px solid var(--chitin-edge);
     border-radius: var(--plate-sm);
     padding: 0.45rem 0.7rem;
@@ -223,8 +240,10 @@
     color: var(--bone-faint);
   }
   h3 {
-    font-size: var(--step-1);
-    margin: 0.5rem 0 0.75rem;
+    font-size: var(--step-2);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    margin: 0.5rem 0 0.85rem;
   }
   .upgrades {
     display: grid;

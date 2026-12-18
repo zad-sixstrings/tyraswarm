@@ -32,9 +32,12 @@
     min-width: 260px;
     padding: 0.8rem 1.1rem;
     border-radius: var(--plate);
-    background: var(--chitin);
+    background: linear-gradient(160deg, var(--chitin-raised), var(--flesh));
     border: 1px solid var(--synapse-dim);
-    box-shadow: 0 0 30px -10px var(--synapse);
+    box-shadow:
+      var(--carapace-edge),
+      0 18px 40px -18px rgba(0, 0, 0, 0.9),
+      0 0 30px -10px var(--synapse);
     animation: arrive 360ms cubic-bezier(0.2, 1.2, 0.4, 1);
   }
   .kind {

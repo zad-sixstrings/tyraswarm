@@ -329,12 +329,12 @@
     // the Shadow in the Warp
     if (synapse) {
       const pulse = reducedMotion ? 0.5 : 0.5 + 0.5 * Math.sin(time / 1400);
-      const g = ctx.createRadialGradient(cx, cy, R * 0.95, cx, cy, R * 1.55);
+      const g = ctx.createRadialGradient(cx, cy, R * 0.95, cx, cy, R * 1.46);
       g.addColorStop(0, `rgba(185,156,255,${0.22 + pulse * 0.12})`);
       g.addColorStop(1, 'rgba(185,156,255,0)');
       ctx.fillStyle = g;
       ctx.beginPath();
-      ctx.arc(cx, cy, R * 1.55, 0, Math.PI * 2);
+      ctx.arc(cx, cy, R * 1.46, 0, Math.PI * 2);
       ctx.fill();
     }
 

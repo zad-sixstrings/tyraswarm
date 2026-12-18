@@ -99,7 +99,7 @@
     border: 1px solid var(--sinew);
     background:
       radial-gradient(500px 200px at 0% 0%, rgba(163, 48, 74, 0.25), transparent 70%),
-      rgba(14, 7, 16, 0.6);
+      rgba(16, 7, 26, 0.6);
     display: grid;
     gap: 0.75rem;
   }
