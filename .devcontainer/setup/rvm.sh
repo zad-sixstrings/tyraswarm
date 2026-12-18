@@ -14,7 +14,9 @@ rvm alias create default $RUBY_VERSION
 
 # compass tries to install ffi 1.17.0 by default (as of 2024/08/27), but that fails because we're pinned to such old versions of everything.
 # manually installing 1.16.0 seems to work.
-gem install ffi -v 1.16.0  
+gem install ffi -v 1.16.0
+# same story for multi_json: 1.16+ needs ruby 3.2. (2026/12/17)
+gem install multi_json -v 1.15.0
 gem install compass
 
 ruby --version

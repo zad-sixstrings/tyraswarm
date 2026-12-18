@@ -1,5 +1,10 @@
 # Build a node-based static site
-FROM node:16-bullseye AS build
+FROM docker.io/library/node:16-bullseye AS build
+
+# Debian 11 (bullseye) is end-of-life: its packages moved to archive.debian.org,
+# and the old mirrors 404 on some of them (sqlite3, which rvm needs to install).
+RUN sed -i -e 's|http://deb.debian.org|http://archive.debian.org|g' /etc/apt/sources.list &&\
+    apt-get update
 
 # ugly ruby stuff; this thing is ancient
 # https://github.com/rvm/ubuntu_rvm
@@ -38,5 +43,5 @@ RUN . /usr/local/rvm/environments/default && OPENSSL_CONF=/dev/null yarn build:d
 
 # Run the static site we just built. No Caddyfile or other config, just static files.
 # "The default config file simply serves files from /usr/share/caddy" - https://hub.docker.com/_/caddy
-FROM caddy:2.8
+FROM docker.io/library/caddy:2.8
 COPY --from=build /app/dist/ /usr/share/caddy
